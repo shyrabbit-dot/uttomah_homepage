@@ -1,5 +1,3 @@
 User-agent: *
 Allow: /
 Disallow: /.claude/
-
-Sitemap: https://uttomah.com/sitemap.xml
