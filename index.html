@@ -301,7 +301,7 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
 
 <section class="hero note" data-n="② 메인 비주얼 – 병원 영상 배경 + 진료센터 바로가기">
   <div class="poster" style="background-image:url('으뜸시안_assets/all/ppl-DSC04615.jpg')"></div>
-  <video autoplay muted loop playsinline preload="metadata" poster="으뜸시안_assets/all/ppl-DSC04615.jpg" src="으뜸시안_assets/tour.mp4"></video><div class="shade"></div>
+  <video id="heroVid" autoplay muted playsinline preload="metadata" poster="으뜸시안_assets/all/ppl-DSC04615.jpg" src="으뜸시안_assets/tour.mp4#t=18"></video><div class="shade"></div>
   <div class="in wrap">
     <div class="en">UT'TOM ANIMAL MEDICAL CENTER</div>
     <h1>어려운 치료일수록, 으뜸에서</h1>
@@ -554,6 +554,11 @@ document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',
 const hd=document.getElementById('hd');
 const onScroll=()=>hd.classList.toggle('solid',scrollY>window.innerHeight*0.6);
 addEventListener('scroll',onScroll,{passive:true});onScroll();
+// 메인 영상: 18초부터 재생하고, 끝나면 다시 18초로 돌아가 반복
+const hv=document.getElementById('heroVid'),HV_START=18;
+const hvSeek=()=>{if(hv.currentTime<HV_START)hv.currentTime=HV_START};
+if(hv.readyState>=1)hvSeek();else hv.addEventListener('loadedmetadata',hvSeek);
+hv.addEventListener('ended',()=>{hv.currentTime=HV_START;hv.play()});
 </script>
 </body>
 </html>
