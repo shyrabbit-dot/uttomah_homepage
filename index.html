@@ -74,6 +74,10 @@ nav.gnb .m:hover .sub,nav.gnb .m:focus-within .sub{opacity:1;visibility:visible;
 nav.gnb .sub a{display:block;padding:14px 24px;font-size:14px;font-weight:500;border-bottom:1px solid rgba(255,255,255,.18);white-space:nowrap}
 nav.gnb .sub a:last-child{border-bottom:0}
 nav.gnb .sub a:hover{background:var(--red-d)}
+/* 준비 중 안내 */
+#soonMsg{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%) scale(.96);background:rgba(20,20,20,.92);color:#fff;padding:26px 40px;text-align:center;font-size:16px;line-height:1.6;z-index:200;opacity:0;visibility:hidden;transition:.25s;pointer-events:none}
+#soonMsg b{display:block;font-size:19px;margin-bottom:4px}
+#soonMsg.on{opacity:1;visibility:visible;transform:translate(-50%,-50%) scale(1)}
 .hd-r{display:flex;align-items:center;gap:20px}
 .hd-r .tel{font-weight:700;color:#fff;font-size:15px}
 header.solid .hd-r .tel{color:var(--ink)}
@@ -300,13 +304,13 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
     <a href="/" class="logo"><span class="mark"></span><span><b>으뜸동물의료센터</b><small>UT'TOM ANIMAL MEDICAL CENTER</small></span></a>
     <nav class="gnb">
       <div class="m"><a href="#about">병원소개</a>
-        <div class="sub"><a class="draft" href="#about">인사말</a><a href="#about">병원소개</a><a class="draft" href="#about">장비소개</a></div></div>
-      <div class="m draft"><a href="#doctors">진료안내</a>
-        <div class="sub"><a href="#doctors">의료진소개</a><a href="#doctors">수의사시간표</a></div></div>
+        <div class="sub"><a class="soon" href="#about">인사말</a><a href="#about">병원소개</a><a class="soon" href="#about">장비소개</a></div></div>
+      <div class="m"><a class="soon" href="#doctors">진료안내</a>
+        <div class="sub"><a class="soon" href="#doctors">의료진소개</a><a class="soon" href="#doctors">수의사시간표</a></div></div>
       <div class="m"><a href="#special">특화진료</a>
-        <div class="sub"><a href="#special">진료센터</a><a href="#heart">심장/신장센터</a><a href="#senior">종양센터</a><a href="#dental">치과센터</a><a href="#surgery">외과센터</a><a class="draft" href="#checkup">건강검진센터</a><a href="#cat">고양이센터</a></div></div>
-      <div class="m draft"><a href="#news">진료케이스</a></div>
-      <div class="m draft"><a href="#news">소식</a></div>
+        <div class="sub"><a href="#special">진료센터</a><a href="#heart">심장/신장센터</a><a href="#senior">종양센터</a><a href="#dental">치과센터</a><a href="#surgery">외과센터</a><a class="soon" href="#checkup">건강검진센터</a><a href="#cat">고양이센터</a></div></div>
+      <div class="m"><a class="soon" href="#news">진료케이스</a></div>
+      <div class="m"><a class="soon" href="#news">소식</a></div>
     </nav>
     <div class="hd-r"><a class="tel" href="tel:032-713-4904">032-713-4904</a><a class="btn red" href="#loc">진료 예약</a></div>
   </div>
@@ -567,6 +571,13 @@ document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',
 const hd=document.getElementById('hd');
 const onScroll=()=>hd.classList.toggle('solid',scrollY>window.innerHeight*0.6);
 addEventListener('scroll',onScroll,{passive:true});onScroll();
+// 아직 내용이 없는 메뉴: 공개 주소에서는 누르면 '준비 중입니다' 안내 (?preview 에서는 그대로 이동)
+const soon=document.createElement('div');soon.id='soonMsg';soon.setAttribute('role','status');
+soon.innerHTML='<b>준비 중입니다</b>더 알찬 내용으로 곧 찾아뵙겠습니다.';document.body.appendChild(soon);
+let soonT;document.querySelectorAll('a.soon').forEach(a=>a.addEventListener('click',e=>{
+  if(document.body.classList.contains('preview'))return;
+  e.preventDefault();soon.classList.add('on');clearTimeout(soonT);soonT=setTimeout(()=>soon.classList.remove('on'),1800);
+}));
 // 메인 영상: 18초부터 재생하고, 끝나면 다시 18초로 돌아가 반복
 const hv=document.getElementById('heroVid'),HV_START=18;
 const hvSeek=()=>{if(hv.currentTime<HV_START)hv.currentTime=HV_START};
