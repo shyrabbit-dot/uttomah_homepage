@@ -3,8 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>으뜸동물의료센터 메인 시안</title>
+<title>으뜸동물의료센터 | 인천 미추홀구 주안 동물병원 · 연중무휴 진료</title>
+<meta name="description" content="인천 미추홀구 주안동 으뜸동물의료센터. 고난이도 치과·외과 수술, 심장내과, 노령동물 전문진료(심부전·신부전·내분비·종양), ISFM 골드 인증 고양이 친화 진료. 연중무휴 10:00–21:00, 시민공원역 2번 출구 300m.">
+<link rel="canonical" href="https://uttomah.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="으뜸동물의료센터">
+<meta property="og:title" content="으뜸동물의료센터 | 인천 미추홀구 주안 동물병원 · 연중무휴 진료">
+<meta property="og:description" content="인천 미추홀구 주안동 으뜸동물의료센터. 고난이도 치과·외과 수술, 심장내과, 노령동물 전문진료(심부전·신부전·내분비·종양), ISFM 골드 인증 고양이 친화 진료. 연중무휴 10:00–21:00, 시민공원역 2번 출구 300m.">
+<meta property="og:url" content="https://uttomah.com/">
+<meta property="og:image" content="https://uttomah.com/%EC%9C%BC%EB%9C%B8%EC%8B%9C%EC%95%88_assets/all/int-DSC04705.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="format-detection" content="telephone=no">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VeterinaryCare","name":"으뜸동물의료센터","alternateName":"UT'TOM ANIMAL MEDICAL CENTER","url":"https://uttomah.com/","image":"https://uttomah.com/%EC%9C%BC%EB%9C%B8%EC%8B%9C%EC%95%88_assets/all/int-DSC04705.jpg","telephone":"+82-32-713-4904","address":{"@type":"PostalAddress","streetAddress":"미추홀대로 662 (주안동) 1층·지하 1층","addressLocality":"미추홀구","addressRegion":"인천광역시","addressCountry":"KR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"21:00"}]}</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
 :root{
@@ -230,7 +241,7 @@ footer .copy{margin-top:56px;padding-top:24px;border-top:1px solid rgba(255,255,
 .qm svg{display:block;margin:0 auto 6px;width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.6}
 
 /* mobile bar */
-.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);grid-template-columns:repeat(4,1fr)}
+.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);grid-auto-flow:column;grid-auto-columns:1fr}
 .mbar a{text-align:center;padding:10px 0 12px;font-size:12px;font-weight:600;color:#fff}
 .mbar a.r{background:var(--red)}
 .mbar svg{display:block;margin:0 auto 4px;width:20px;height:20px;stroke:#fff;fill:none;stroke-width:1.6}
@@ -239,6 +250,8 @@ footer .copy{margin-top:56px;padding-top:24px;border-top:1px solid rgba(255,255,
 .note{position:relative}
 .note[data-n]::after{content:attr(data-n);position:absolute;top:14px;left:14px;background:#fff3c4;color:#6b5300;border:1px solid #e9d37a;font-size:12px;font-weight:700;padding:4px 10px;z-index:20;pointer-events:none;letter-spacing:0}
 body.hide-notes .note[data-n]::after{display:none}
+/* public view: notes, toggle and unfinished (draft) parts appear only at ?preview */
+body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.preview) .draft{display:none!important}
 .toggle{position:fixed;left:16px;bottom:16px;z-index:70;background:#fff3c4;border:1px solid #e9d37a;padding:8px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
 
 @media (max-width:1100px){
@@ -275,14 +288,15 @@ body.hide-notes .note[data-n]::after{display:none}
 </style>
 </head>
 <body>
+<script>if(/[?&]preview\b/.test(location.search))document.body.classList.add('preview')</script>
 
 <div class="strip note" data-n="① 상단 띠 공지"><b>NOTICE</b>연중무휴 진료합니다. 접수 마감은 오후 8시 30분입니다. <button aria-label="닫기" onclick="this.parentElement.remove()">×</button></div>
 
 <header id="hd">
   <div class="wrap hd">
-    <a href="#" class="logo"><span class="mark"></span><span><b>으뜸동물의료센터</b><small>UT'TOM ANIMAL MEDICAL CENTER</small></span></a>
+    <a href="/" class="logo"><span class="mark"></span><span><b>으뜸동물의료센터</b><small>UT'TOM ANIMAL MEDICAL CENTER</small></span></a>
     <nav class="gnb">
-      <a href="#about">병원소개</a><a href="#special">진료과목</a><a href="#senior">노령동물</a><a href="#cat">고양이센터</a><a href="#checkup">건강검진</a><a href="#news">소식</a>
+      <a href="#about">병원소개</a><a href="#special">진료과목</a><a href="#senior">노령동물</a><a href="#cat">고양이센터</a><a class="draft" href="#checkup">건강검진</a><a class="draft" href="#news">소식</a>
     </nav>
     <div class="hd-r"><a class="tel" href="tel:032-713-4904">032-713-4904</a><a class="btn red" href="#loc">진료 예약</a></div>
   </div>
@@ -362,11 +376,11 @@ body.hide-notes .note[data-n]::after{display:none}
       <h2 class="sec">숨소리와 기침,<br>그냥 넘기지 마세요</h2>
       <p class="lead">심장 질환은 조기 진단과 꾸준한 관리가 중요합니다. 진단부터 약물 조절, 정기 재검까지 같은 의료진이 함께합니다.</p>
       <ol class="steps">
-        <li><i>01</i><div><b>정밀 진단</b><span>청진 · 흉부 X-ray · 심장 초음파 등 (보유 장비 입력)</span></div></li>
+        <li><i>01</i><div><b>정밀 진단</b><span>청진 · 흉부 X-ray · 심장 초음파 등<em class="draft"> (보유 장비 입력)</em></span></div></li>
         <li><i>02</i><div><b>단계별 치료 계획</b><span>질환 단계에 맞춘 약물 조절</span></div></li>
         <li><i>03</i><div><b>꾸준한 관리</b><span>정기 재검과 집에서의 호흡수 체크 안내</span></div></li>
       </ol>
-      <div class="tagrow"><span>이첨판폐쇄부전증</span><span>고양이 비대성심근병증</span><span>주요 질환 입력</span></div>
+      <div class="tagrow"><span>이첨판폐쇄부전증</span><span>고양이 비대성심근병증</span><span class="draft">주요 질환 입력</span></div>
     </div>
   </div>
 </section>
@@ -381,9 +395,9 @@ body.hide-notes .note[data-n]::after{display:none}
       <ol class="steps">
         <li><i>01</i><div><b>수술 전 정밀 평가</b><span>전신 상태를 확인하고 수술 계획을 세웁니다</span></div></li>
         <li><i>02</i><div><b>멸균 수술실 · C-arm</b><span>수술 중 실시간으로 뼈와 고정 상태를 확인합니다</span></div></li>
-        <li><i>03</i><div><b>수술 후 관리</b><span>입원 케어와 회복 안내 (내용 입력)</span></div></li>
+        <li><i>03</i><div><b>수술 후 관리</b><span>입원 케어와 회복 안내<em class="draft"> (내용 입력)</em></span></div></li>
       </ol>
-      <div class="tagrow"><span>슬개골 탈구</span><span>십자인대 파열</span><span>골절</span><span>대표 수술 입력</span></div>
+      <div class="tagrow"><span>슬개골 탈구</span><span>십자인대 파열</span><span>골절</span><span class="draft">대표 수술 입력</span></div>
     </div>
   </div>
 </section>
@@ -396,7 +410,7 @@ body.hide-notes .note[data-n]::after{display:none}
       <h2 class="sec">고양이가 덜 긴장하는<br>진료를 고민합니다</h2>
       <div class="badge"><div class="seal">ISFM<br>GOLD</div><div><b>Cat Friendly Clinic · Gold</b><span>세계고양이수의사회 골드 인증</span></div></div>
       <p class="lead">고양이 전용 대기실을 따로 두고, 고양이의 습성에 맞춘 진료 방식으로 스트레스를 줄입니다.</p>
-      <a class="txtlink" href="#">고양이 첫 방문 가이드 <i class="arrow"></i></a>
+      <a class="txtlink draft" href="#">고양이 첫 방문 가이드 <i class="arrow"></i></a>
     </div>
   </div>
 </section>
@@ -408,14 +422,14 @@ body.hide-notes .note[data-n]::after{display:none}
       <p class="lead">으뜸을 찾는 아이들 중 노령동물의 비중이 높습니다. 노령기에 흔히 함께 찾아오는 질환들을 따로 보지 않고, 한 아이의 몸 전체를 보며 치료합니다.</p>
     </div>
     <div class="sr-grid">
-      <a class="sr-card" href="#"><span class="n">01</span><h3>심부전</h3><p>심장내과 진료와 연계해 단계별 약물 조절과 정기 재검으로 관리합니다.</p><div class="sy">기침 · 호흡 증가 · 쉽게 지침</div></a>
-      <a class="sr-card" href="#"><span class="n">02</span><h3>신부전</h3><p>신장 기능 검사로 단계를 확인하고, 수액 · 식이 · 약물로 진행을 늦춥니다.</p><div class="sy">물을 많이 마심 · 소변 증가 · 식욕 저하</div></a>
-      <a class="sr-card" href="#"><span class="n">03</span><h3>내분비 질환</h3><p>당뇨, 쿠싱, 갑상선 질환 등 호르몬 이상을 진단하고 장기적으로 조절합니다.</p><div class="sy">체중 변화 · 털 빠짐 · 다음다뇨</div></a>
-      <a class="sr-card" href="#"><span class="n">04</span><h3>종양</h3><p>영상 · 세포 검사로 진단하고, 수술 · 약물 · 통증 관리 중 아이에게 맞는 방법을 함께 정합니다.</p><div class="sy">혹이 만져짐 · 체중 감소 · 기력 저하</div></a>
+      <div class="sr-card"><span class="n">01</span><h3>심부전</h3><p>심장내과 진료와 연계해 단계별 약물 조절과 정기 재검으로 관리합니다.</p><div class="sy">기침 · 호흡 증가 · 쉽게 지침</div></div>
+      <div class="sr-card"><span class="n">02</span><h3>신부전</h3><p>신장 기능 검사로 단계를 확인하고, 수액 · 식이 · 약물로 진행을 늦춥니다.</p><div class="sy">물을 많이 마심 · 소변 증가 · 식욕 저하</div></div>
+      <div class="sr-card"><span class="n">03</span><h3>내분비 질환</h3><p>당뇨, 쿠싱, 갑상선 질환 등 호르몬 이상을 진단하고 장기적으로 조절합니다.</p><div class="sy">체중 변화 · 털 빠짐 · 다음다뇨</div></div>
+      <div class="sr-card"><span class="n">04</span><h3>종양</h3><p>영상 · 세포 검사로 진단하고, 수술 · 약물 · 통증 관리 중 아이에게 맞는 방법을 함께 정합니다.</p><div class="sy">혹이 만져짐 · 체중 감소 · 기력 저하</div></div>
     </div>
     <div class="sr-foot">
       <p class="lead">노령동물은 증상이 늦게 나타납니다. 7살이 넘었다면 정기 검진을 권합니다.</p>
-      <a class="btn red" href="#checkup">노령 정밀 검진 보기 <i class="arrow"></i></a>
+      <a class="btn red draft" href="#checkup">노령 정밀 검진 보기 <i class="arrow"></i></a><a class="btn red" href="tel:032-713-4904">노령동물 진료 상담 · 032-713-4904</a>
     </div>
   </div>
 </section>
@@ -452,7 +466,7 @@ body.hide-notes .note[data-n]::after{display:none}
   </div>
 </section>
 
-<section class="docs note" data-n="⑫ 의료진 (이름 · 직함 입력 필요)">
+<section class="docs note draft" data-n="⑫ 의료진 (이름 · 직함 입력 필요)">
   <div class="wrap">
     <div class="eyebrow">Doctors</div>
     <h2 class="sec">으뜸의 의료진</h2>
@@ -465,7 +479,7 @@ body.hide-notes .note[data-n]::after{display:none}
   </div>
 </section>
 
-<section id="checkup" class="note" data-n="⑬ 건강검진 – 노령 검진 강조 (구성 · 가격 확정 필요)">
+<section id="checkup" class="note draft" data-n="⑬ 건강검진 – 노령 검진 강조 (구성 · 가격 확정 필요)">
   <div class="wrap">
     <div class="eyebrow">Health Check</div>
     <h2 class="sec">나이에 맞는 건강검진</h2>
@@ -478,7 +492,7 @@ body.hide-notes .note[data-n]::after{display:none}
   </div>
 </section>
 
-<section id="news" class="note" data-n="⑭ 치료 케이스(블로그 연동) + 공지" style="padding-top:0">
+<section id="news" class="note draft" data-n="⑭ 치료 케이스(블로그 연동) + 공지" style="padding-top:0">
   <div class="wrap">
     <div class="eyebrow">News</div>
     <h2 class="sec">으뜸 소식</h2>
@@ -503,16 +517,16 @@ body.hide-notes .note[data-n]::after{display:none}
     <div class="eyebrow">Location</div>
     <h2 class="sec">오시는 길</h2>
     <div class="grid">
-      <div class="ph img" style="background-image:url('으뜸시안_assets/all/int-DSC04705.jpg')"><span class="pin">실제 지도(네이버 · 카카오) 삽입 위치</span></div>
+      <div class="ph img" style="background-image:url('으뜸시안_assets/all/int-DSC04705.jpg')"><span class="pin draft">실제 지도(네이버 · 카카오) 삽입 위치</span></div>
       <div class="info">
         <dl>
           <dt>주소</dt><dd>인천 미추홀구 미추홀대로 662<br>1층 · 지하 1층 (주안동)</dd>
           <dt>지하철</dt><dd>인천2호선 시민공원역 2번 출구 약 300m</dd>
           <dt>진료시간</dt><dd>연중무휴 10:00 – 21:00<br>접수 마감 20:30</dd>
-          <dt>주차</dt><dd>주차 안내 입력</dd>
+          <dt class="draft">주차</dt><dd class="draft">주차 안내 입력</dd>
           <dt>전화</dt><dd>032-713-4904</dd>
         </dl>
-        <div class="btns"><a class="btn red" href="tel:032-713-4904">전화 예약</a><a class="btn dark" href="#">카카오톡 상담</a><a class="btn dark" href="#">길찾기</a></div>
+        <div class="btns"><a class="btn red" href="tel:032-713-4904">전화 예약</a><a class="btn dark draft" href="#">카카오톡 상담</a><a class="btn dark" href="https://map.naver.com/p/search/%EC%9C%BC%EB%9C%B8%EB%8F%99%EB%AC%BC%EC%9D%98%EB%A3%8C%EC%84%BC%ED%84%B0%20%EC%9D%B8%EC%B2%9C%20%EB%AF%B8%EC%B6%94%ED%99%80%EB%8C%80%EB%A1%9C%20662" target="_blank" rel="noopener">길찾기</a></div>
       </div>
     </div>
   </div>
@@ -525,20 +539,20 @@ body.hide-notes .note[data-n]::after{display:none}
       <div><h5>진료시간</h5><p>연중무휴 10:00 – 21:00<br>접수 마감 20:30</p></div>
       <div><h5>채널</h5><p>Instagram @uttom.ah<br>카카오톡 채널 · 네이버 블로그</p></div>
     </div>
-    <div class="copy">대표자 · 사업자등록번호 입력 &nbsp;|&nbsp; 개인정보처리방침 &nbsp;|&nbsp; 진료비 안내 &nbsp;&nbsp; © 으뜸동물의료센터</div>
+    <div class="copy"><span class="draft">대표자 · 사업자등록번호 입력 &nbsp;|&nbsp; 개인정보처리방침 &nbsp;|&nbsp; 진료비 안내 &nbsp;&nbsp; </span>© 으뜸동물의료센터</div>
   </div>
 </footer>
 
 <nav class="qm note" data-n="⑯ 우측 퀵메뉴">
   <a href="#loc"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>진료 예약</a>
   <a href="tel:032-713-4904"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>전화 상담</a>
-  <a href="#"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>카톡 상담</a>
+  <a class="draft" href="#"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>카톡 상담</a>
   <a href="#loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>오시는 길</a>
 </nav>
 
 <nav class="mbar">
   <a href="tel:032-713-4904"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>전화</a>
-  <a href="#"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>카톡 상담</a>
+  <a class="draft" href="#"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>카톡 상담</a>
   <a href="#loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>길찾기</a>
   <a class="r" href="#loc"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>예약</a>
 </nav>
