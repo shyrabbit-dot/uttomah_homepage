@@ -63,23 +63,24 @@ header.solid .logo{color:var(--ink)}
 .logo .mark::before{width:18px;height:5px}.logo .mark::after{width:5px;height:18px}
 .logo b{font-size:20px;font-weight:800;letter-spacing:-.02em;display:block;line-height:1.1}
 .logo small{display:block;font-size:10px;letter-spacing:.22em;opacity:.7;font-weight:600}
-nav.gnb{display:flex;gap:48px;font-weight:600;font-size:16px;color:#fff}
+nav.gnb{display:flex;gap:8px;font-weight:600;font-size:16px;color:#fff;align-self:stretch;align-items:stretch}
 header.solid nav.gnb{color:var(--ink)}
-nav.gnb .m{position:relative}
-nav.gnb .m>a{position:relative;display:block;padding:30px 0}
-nav.gnb .m>a::after{content:"";position:absolute;left:0;right:0;bottom:22px;height:2px;background:var(--red);transform:scaleX(0);transition:.25s}
-nav.gnb .m:hover>a::after,nav.gnb .m:focus-within>a::after{transform:scaleX(1)}
-nav.gnb .sub{position:absolute;top:100%;left:50%;transform:translate(-50%,8px);min-width:168px;background:#fff;color:var(--ink);border-top:2px solid var(--red);box-shadow:0 12px 28px rgba(0,0,0,.14);padding:10px 0;opacity:0;visibility:hidden;transition:.2s;z-index:10}
-nav.gnb .m:hover .sub,nav.gnb .m:focus-within .sub{opacity:1;visibility:visible;transform:translate(-50%,0)}
-nav.gnb .sub a{display:block;padding:10px 22px;font-size:15px;font-weight:500;white-space:nowrap;text-align:center}
-nav.gnb .sub a:hover{color:var(--red);background:var(--bg2)}
+/* 상단 메뉴: 마우스를 올리면 메뉴 칸이 빨간색으로 바뀌고 바로 아래로 하위메뉴가 펼쳐짐 (fmamc.kr 방식) */
+nav.gnb .m{position:relative;display:flex}
+nav.gnb .m>a{display:flex;align-items:center;padding:0 24px;transition:background .2s,color .2s}
+nav.gnb .m:hover>a,nav.gnb .m:focus-within>a{background:var(--red);color:#fff}
+nav.gnb .sub{position:absolute;top:100%;left:0;min-width:100%;background:var(--red);color:#fff;padding:6px 0 10px;box-shadow:0 14px 30px rgba(0,0,0,.18);opacity:0;visibility:hidden;transform:translateY(-6px);transition:.2s;z-index:10}
+nav.gnb .m:hover .sub,nav.gnb .m:focus-within .sub{opacity:1;visibility:visible;transform:none}
+nav.gnb .sub a{display:block;padding:14px 24px;font-size:14px;font-weight:500;border-bottom:1px solid rgba(255,255,255,.18);white-space:nowrap}
+nav.gnb .sub a:last-child{border-bottom:0}
+nav.gnb .sub a:hover{background:var(--red-d)}
 .hd-r{display:flex;align-items:center;gap:20px}
 .hd-r .tel{font-weight:700;color:#fff;font-size:15px}
 header.solid .hd-r .tel{color:var(--ink)}
 .hd-r .btn{height:44px;padding:0 20px}
 .logo,.logo b,.logo small,nav.gnb a,.hd-r .tel,.hd-r .btn{white-space:nowrap}
 .hd{gap:24px}
-@media (max-width:1280px){nav.gnb{gap:32px}.hd-r .tel{display:none}}
+@media (max-width:1280px){nav.gnb .m>a{padding:0 16px}.hd-r .tel{display:none}}
 
 /* hero */
 .hero{position:relative;height:calc(100vh - 84px - 36px);min-height:640px;margin-top:-84px;color:#fff;overflow:hidden;display:flex;align-items:center}
@@ -257,7 +258,7 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
 .toggle{position:fixed;left:16px;bottom:16px;z-index:70;background:#fff3c4;border:1px solid #e9d37a;padding:8px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
 
 @media (max-width:1100px){
-  nav.gnb{gap:22px;font-size:15px}
+  nav.gnb{gap:0;font-size:15px}nav.gnb .m>a{padding:0 12px}
   header .logo small{display:none}
   .split .tx{padding:72px 48px}
   .centers .row{grid-template-columns:repeat(3,1fr)}
