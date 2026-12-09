@@ -65,9 +65,14 @@ header.solid .logo{color:var(--ink)}
 .logo small{display:block;font-size:10px;letter-spacing:.22em;opacity:.7;font-weight:600}
 nav.gnb{display:flex;gap:48px;font-weight:600;font-size:16px;color:#fff}
 header.solid nav.gnb{color:var(--ink)}
-nav.gnb a{position:relative;padding:30px 0}
-nav.gnb a::after{content:"";position:absolute;left:0;right:0;bottom:22px;height:2px;background:var(--red);transform:scaleX(0);transition:.25s}
-nav.gnb a:hover::after{transform:scaleX(1)}
+nav.gnb .m{position:relative}
+nav.gnb .m>a{position:relative;display:block;padding:30px 0}
+nav.gnb .m>a::after{content:"";position:absolute;left:0;right:0;bottom:22px;height:2px;background:var(--red);transform:scaleX(0);transition:.25s}
+nav.gnb .m:hover>a::after,nav.gnb .m:focus-within>a::after{transform:scaleX(1)}
+nav.gnb .sub{position:absolute;top:100%;left:50%;transform:translate(-50%,8px);min-width:168px;background:#fff;color:var(--ink);border-top:2px solid var(--red);box-shadow:0 12px 28px rgba(0,0,0,.14);padding:10px 0;opacity:0;visibility:hidden;transition:.2s;z-index:10}
+nav.gnb .m:hover .sub,nav.gnb .m:focus-within .sub{opacity:1;visibility:visible;transform:translate(-50%,0)}
+nav.gnb .sub a{display:block;padding:10px 22px;font-size:15px;font-weight:500;white-space:nowrap;text-align:center}
+nav.gnb .sub a:hover{color:var(--red);background:var(--bg2)}
 .hd-r{display:flex;align-items:center;gap:20px}
 .hd-r .tel{font-weight:700;color:#fff;font-size:15px}
 header.solid .hd-r .tel{color:var(--ink)}
@@ -293,7 +298,14 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
   <div class="wrap hd">
     <a href="/" class="logo"><span class="mark"></span><span><b>으뜸동물의료센터</b><small>UT'TOM ANIMAL MEDICAL CENTER</small></span></a>
     <nav class="gnb">
-      <a href="#about">병원소개</a><a href="#special">진료과목</a><a href="#senior">노령동물</a><a href="#cat">고양이센터</a><a class="draft" href="#checkup">건강검진</a><a class="draft" href="#news">소식</a>
+      <div class="m"><a href="#about">병원소개</a>
+        <div class="sub"><a class="draft" href="#about">인사말</a><a href="#about">병원소개</a><a class="draft" href="#about">장비소개</a></div></div>
+      <div class="m draft"><a href="#doctors">진료안내</a>
+        <div class="sub"><a href="#doctors">의료진소개</a><a href="#doctors">수의사시간표</a></div></div>
+      <div class="m"><a href="#special">특화진료</a>
+        <div class="sub"><a href="#special">진료센터</a><a href="#heart">심장/신장센터</a><a href="#senior">종양센터</a><a href="#dental">치과센터</a><a href="#surgery">외과센터</a><a class="draft" href="#checkup">건강검진센터</a><a href="#cat">고양이센터</a></div></div>
+      <div class="m draft"><a href="#news">진료케이스</a></div>
+      <div class="m draft"><a href="#news">소식</a></div>
     </nav>
     <div class="hd-r"><a class="tel" href="tel:032-713-4904">032-713-4904</a><a class="btn red" href="#loc">진료 예약</a></div>
   </div>
@@ -453,7 +465,7 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
   </div>
 </section>
 
-<section class="docs note draft" data-n="⑫ 의료진 (이름 · 직함 입력 필요)">
+<section id="doctors" class="docs note draft" data-n="⑫ 의료진 (이름 · 직함 입력 필요)">
   <div class="wrap">
     <div class="eyebrow">Doctors</div>
     <h2 class="sec">으뜸의 의료진</h2>
