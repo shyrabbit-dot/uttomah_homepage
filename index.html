@@ -99,7 +99,7 @@ header.solid .hd-r .tel{color:var(--ink)}
 .hero p{font-size:18px;color:rgba(255,255,255,.85);max-width:720px;margin:0 auto 36px}
 .hero .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .centers{position:absolute;left:0;right:0;bottom:0;z-index:3;border-top:1px solid rgba(255,255,255,.18);background:rgba(10,12,15,.45);backdrop-filter:blur(6px)}
-.centers .row{display:grid;grid-template-columns:repeat(5,1fr)}
+.centers .row{display:grid;grid-template-columns:repeat(4,1fr)}
 .centers a{padding:26px 24px;border-right:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;align-items:center;transition:.2s}
 .centers a:first-child{border-left:1px solid rgba(255,255,255,.14)}
 .centers a:hover{background:var(--red)}
@@ -257,6 +257,7 @@ footer .copy{margin-top:56px;padding-top:24px;border-top:1px solid rgba(255,255,
 
 /* designer notes */
 .note{position:relative}
+.qm.note{position:fixed} /* 퀵메뉴는 스크롤해도 화면에 고정 */
 .note[data-n]::after{content:attr(data-n);position:absolute;top:14px;left:14px;background:#fff3c4;color:#6b5300;border:1px solid #e9d37a;font-size:12px;font-weight:700;padding:4px 10px;z-index:20;pointer-events:none;letter-spacing:0}
 body.hide-notes .note[data-n]::after{display:none}
 /* public view: notes, toggle and unfinished (draft) parts appear only at ?preview */
@@ -267,8 +268,6 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
   nav.gnb{gap:0;font-size:15px}nav.gnb .m>a{padding:0 12px}
   header .logo small{display:none}
   .split .tx{padding:72px 48px}
-  .centers .row{grid-template-columns:repeat(3,1fr)}
-  .centers a:nth-child(n+4){display:none}
 }
 @media (max-width:960px){
   nav.gnb,.hd-r .tel,.qm{display:none}
@@ -329,11 +328,10 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
   </div>
   <div class="centers">
     <div class="wrap"><div class="row">
-      <a href="#dental"><span><small>DENTAL</small><b>치과센터</b></span><i class="arrow"></i></a>
       <a href="#heart"><span><small>CARDIOLOGY</small><b>심장내과</b></span><i class="arrow"></i></a>
       <a href="#surgery"><span><small>SURGERY</small><b>외과센터</b></span><i class="arrow"></i></a>
-      <a href="#senior"><span><small>SENIOR CARE</small><b>노령동물</b></span><i class="arrow"></i></a>
-      <a href="#cat"><span><small>CAT CLINIC</small><b>고양이센터</b></span><i class="arrow"></i></a>
+      <a href="#dental"><span><small>DENTAL</small><b>치과센터</b></span><i class="arrow"></i></a>
+      <a class="soon" href="#checkup"><span><small>HEALTH CHECK</small><b>건강검진센터</b></span><i class="arrow"></i></a>
     </div></div>
   </div>
 </section>
@@ -347,10 +345,10 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
   </div></div>
 </div>
 
-<section id="special" class="note" data-n="④ 4대 강점 – 사진 카드">
+<section id="special" class="note" data-n="④ 으뜸의 특별함 – 병원 가치관 소개 (내용 확정 필요)">
   <div class="wrap">
     <div class="sp-head">
-      <div><div class="eyebrow">Specialty</div><h2 class="sec">으뜸이 자신 있는 진료</h2></div>
+      <div><div class="eyebrow">Our Value</div><h2 class="sec">으뜸의 특별함</h2></div>
       <p class="lead">다른 병원에서 어렵다는 이야기를 들으셨다면, 한 번 더 상담해 보세요.</p>
     </div>
     <div class="cards4">
