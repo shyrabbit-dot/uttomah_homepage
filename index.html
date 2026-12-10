@@ -18,270 +18,7 @@
 <meta name="format-detection" content="telephone=no">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VeterinaryCare","name":"으뜸동물의료센터","alternateName":"UT'TOM ANIMAL MEDICAL CENTER","url":"https://uttomah.com/","image":"https://uttomah.com/%EC%9C%BC%EB%9C%B8%EC%8B%9C%EC%95%88_assets/all/int-DSC04705.jpg","telephone":"+82-32-713-4904","address":{"@type":"PostalAddress","streetAddress":"미추홀대로 662 (주안동) 1층·지하 1층","addressLocality":"미추홀구","addressRegion":"인천광역시","addressCountry":"KR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"21:00"}]}</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<style>
-:root{
-  --ink:#15181C; --ink2:#23272D; --body:#3B4048; --muted:#6E737A; --line:#E2E0DC;
-  --bg2:#F4F3F1; --white:#fff; --red:#D63F2A; --red-d:#B8321F;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Pretendard,"Noto Sans KR",sans-serif;color:var(--body);background:#fff;font-size:16px;line-height:1.7;word-break:keep-all;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
-h1,h2,h3,h4{color:var(--ink);letter-spacing:-.025em;line-height:1.3}
-.eyebrow{font-size:13px;font-weight:700;letter-spacing:.24em;color:var(--red);text-transform:uppercase;display:flex;align-items:center;gap:10px}
-.eyebrow::before{content:"";width:24px;height:2px;background:var(--red)}
-h2.sec{font-size:clamp(28px,3.4vw,44px);font-weight:800;margin:16px 0 18px}
-.lead{color:var(--muted);font-size:17px;max-width:620px}
-section{padding:120px 0}
-.ph{background:#e6e3df;position:relative;overflow:hidden}
-.ph.img{background-size:cover;background-position:center;background-repeat:no-repeat}
-.btn{display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 28px;font-weight:700;font-size:15px;transition:.2s;border:1px solid transparent}
-.btn.red{background:var(--red);color:#fff}
-.btn.red:hover{background:var(--red-d)}
-.btn.line{border-color:rgba(255,255,255,.6);color:#fff}
-.btn.line:hover{background:#fff;color:var(--ink)}
-.btn.dark{border-color:var(--ink);color:var(--ink)}
-.btn.dark:hover{background:var(--ink);color:#fff}
-.arrow{display:inline-block;width:18px;height:1px;background:currentColor;position:relative}
-.arrow::after{content:"";position:absolute;right:0;top:-4px;width:8px;height:8px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg)}
-
-/* notice strip */
-.strip{background:var(--ink);color:#c9ccd1;font-size:13px;text-align:center;padding:9px 40px;position:relative;z-index:60}
-.strip b{color:#fff;margin-right:8px}
-.strip button{position:absolute;right:16px;top:50%;transform:translateY(-50%);background:none;border:0;color:#9aa0a6;font-size:18px;cursor:pointer}
-
-/* header */
-header{position:sticky;top:0;z-index:50;background:rgba(21,24,28,.55);border-bottom:1px solid rgba(255,255,255,.12);transition:.3s}
-/* 헤더 흐림 효과는 별도 층에 둠 (헤더에 직접 걸면 하위메뉴의 흐림 효과가 작동하지 않음) */
-header::before{content:"";position:absolute;inset:0;z-index:-1;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-header.solid{background:#fff;border-bottom-color:var(--line)}
-.hd{display:flex;align-items:center;justify-content:space-between;height:84px}
-.logo{display:flex;align-items:center;gap:12px;color:#fff}
-header.solid .logo{color:var(--ink)}
-.logo .mark{width:34px;height:34px;background:var(--red);position:relative;flex:none}
-.logo .mark::before,.logo .mark::after{content:"";position:absolute;background:#fff;left:50%;top:50%;transform:translate(-50%,-50%)}
-.logo .mark::before{width:18px;height:5px}.logo .mark::after{width:5px;height:18px}
-.logo b{font-size:20px;font-weight:800;letter-spacing:-.02em;display:block;line-height:1.1}
-.logo small{display:block;font-size:10px;letter-spacing:.22em;opacity:.7;font-weight:600}
-nav.gnb{display:flex;gap:8px;font-weight:600;font-size:16px;color:#fff;align-self:stretch;align-items:stretch}
-header.solid nav.gnb{color:var(--ink)}
-/* 상단 메뉴: 마우스를 올리면 메뉴 칸이 빨간색으로 바뀌고 바로 아래로 하위메뉴가 펼쳐짐 (fmamc.kr 방식) */
-nav.gnb .m{position:relative;display:flex}
-nav.gnb .m>a{display:flex;align-items:center;padding:0 24px;transition:background .2s,color .2s}
-nav.gnb .m:hover>a,nav.gnb .m:focus-within>a{background:rgba(214,63,42,.5);color:#fff}
-nav.gnb .sub{position:absolute;top:100%;left:0;min-width:100%;background:rgba(214,63,42,.5);color:#fff;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:6px 0 10px;box-shadow:0 14px 30px rgba(0,0,0,.18);opacity:0;visibility:hidden;transform:translateY(-6px);transition:.2s;z-index:10}
-nav.gnb .m:hover .sub,nav.gnb .m:focus-within .sub{opacity:1;visibility:visible;transform:none}
-nav.gnb .sub a{display:block;padding:14px 24px;font-size:14px;font-weight:500;border-bottom:1px solid rgba(255,255,255,.18);white-space:nowrap}
-nav.gnb .sub a:last-child{border-bottom:0}
-nav.gnb .sub a:hover{background:rgba(0,0,0,.12)}
-/* 준비 중 안내 */
-#soonMsg{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%) scale(.96);background:rgba(20,20,20,.92);color:#fff;padding:26px 40px;text-align:center;font-size:16px;line-height:1.6;z-index:200;opacity:0;visibility:hidden;transition:.25s;pointer-events:none}
-#soonMsg b{display:block;font-size:19px;margin-bottom:4px}
-#soonMsg.on{opacity:1;visibility:visible;transform:translate(-50%,-50%) scale(1)}
-.logo,.logo b,.logo small,nav.gnb a{white-space:nowrap}
-.hd{gap:24px}
-@media (max-width:1280px){nav.gnb .m>a{padding:0 16px}}
-
-/* hero */
-.hero{position:relative;height:calc(100vh - 84px - 36px);min-height:640px;margin-top:-84px;color:#fff;overflow:hidden;display:flex;align-items:center}
-.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero .poster{background-size:cover;background-position:center}
-.hero .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,12,15,.55),rgba(10,12,15,.35) 40%,rgba(10,12,15,.75))}
-.hero .in{position:relative;z-index:2;width:100%;text-align:center;padding-top:60px}
-.hero .en{font-size:14px;letter-spacing:.4em;font-weight:600;opacity:.85}
-.hero h1{color:#fff;font-size:clamp(40px,6vw,76px);font-weight:800;margin:20px 0 22px;letter-spacing:-.035em}
-.hero p{font-size:18px;color:rgba(255,255,255,.85);max-width:720px;margin:0 auto 36px}
-.hero .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.centers{position:absolute;left:0;right:0;bottom:0;z-index:3;border-top:1px solid rgba(255,255,255,.18);background:rgba(10,12,15,.45);backdrop-filter:blur(6px)}
-.centers .row{display:grid;grid-template-columns:repeat(4,1fr)}
-.centers a{padding:26px 24px;border-right:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;align-items:center;transition:.2s}
-.centers a:first-child{border-left:1px solid rgba(255,255,255,.14)}
-.centers a:hover{background:var(--red)}
-.centers small{display:block;font-size:11px;letter-spacing:.2em;opacity:.7;font-weight:600}
-.centers b{font-size:17px;font-weight:700}
-
-/* quick info */
-.quick{border-bottom:1px solid var(--line)}
-.quick .row{display:grid;grid-template-columns:repeat(4,1fr)}
-.quick .it{padding:30px 28px;border-right:1px solid var(--line)}
-.quick .it:first-child{border-left:1px solid var(--line)}
-.quick small{color:var(--muted);font-size:13px;font-weight:600;letter-spacing:.05em}
-.quick strong{display:block;font-size:20px;color:var(--ink);font-weight:800;margin-top:4px;letter-spacing:-.02em}
-.quick strong.r{color:var(--red)}
-
-/* specialty cards */
-.sp-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
-.cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px}
-.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:56px}
-.pcard{display:block;background:#fff;transition:.3s}
-.pcard .ph{aspect-ratio:4/5}
-.pcard .ph.img{transition:transform .6s}
-.pcard .imgbox{overflow:hidden;position:relative}
-.pcard:hover .ph.img{transform:scale(1.05)}
-.pcard .tag{position:absolute;left:0;bottom:0;background:var(--ink);color:#fff;font-size:13px;font-weight:700;padding:10px 16px;letter-spacing:.02em}
-.pcard .num{font-size:13px;font-weight:700;color:var(--red);letter-spacing:.15em;margin:22px 0 6px}
-.pcard h3{font-size:22px;font-weight:800}
-.pcard p{color:var(--muted);font-size:15px;margin-top:10px}
-.pcard .more{display:inline-flex;align-items:center;gap:10px;margin-top:18px;font-weight:700;font-size:14px;color:var(--ink)}
-
-/* feature split sections */
-.split{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
-.split .ph{min-height:640px}
-.split .tx{padding:100px 80px;display:flex;flex-direction:column;justify-content:center}
-.split.rev .ph{order:2}
-.feat{padding:0}
-.feat.gray{background:var(--bg2)}
-.feat.dark{background:var(--ink);color:#C3C7CC}
-.feat.dark h2,.feat.dark h3{color:#fff}
-.feat.dark .lead{color:#AEB3B9}
-.stats{display:grid;grid-template-columns:1fr 1fr;margin-top:40px;border-top:1px solid rgba(255,255,255,.16)}
-.stat{padding:26px 0;border-bottom:1px solid rgba(255,255,255,.16)}
-.stat:nth-child(odd){padding-right:24px;border-right:1px solid rgba(255,255,255,.16)}
-.stat:nth-child(even){padding-left:24px}
-.stat b{display:block;font-size:30px;font-weight:800;color:#fff;letter-spacing:-.03em;line-height:1.2}
-.stat span{font-size:14px;color:#AEB3B9}
-ol.steps{list-style:none;margin-top:36px;border-top:1px solid var(--line)}
-ol.steps li{display:grid;grid-template-columns:56px 1fr;padding:22px 0;border-bottom:1px solid var(--line)}
-ol.steps li i{font-style:normal;font-weight:800;color:var(--red);font-size:15px;letter-spacing:.05em}
-ol.steps b{display:block;color:var(--ink);font-size:17px}
-ol.steps span{color:var(--muted);font-size:15px}
-.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-.tagrow span{border:1px solid var(--line);color:var(--body);padding:6px 14px;font-size:13px;font-weight:600;background:#fff}
-.badge{display:flex;align-items:center;gap:18px;border:1px solid var(--line);background:#fff;padding:18px 22px;margin:8px 0 24px;max-width:440px}
-.badge .seal{width:56px;height:56px;border:2px solid #B8902E;color:#B8902E;display:grid;place-items:center;font-weight:800;font-size:12px;letter-spacing:.05em;flex:none}
-.badge b{display:block;color:var(--ink)}
-.badge span{font-size:13px;color:var(--muted)}
-.txtlink{display:inline-flex;align-items:center;gap:12px;margin-top:32px;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding-bottom:6px;align-self:flex-start}
-
-/* senior */
-.senior{background:#1E2227;color:#C3C7CC}
-.senior h2,.senior h3{color:#fff}
-.senior .lead{color:#AEB3B9}
-.sr-head{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end}
-.sr-grid{display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px;border-top:1px solid rgba(255,255,255,.16)}
-.sr-card{padding:36px 28px 40px;border-right:1px solid rgba(255,255,255,.12);transition:.25s;display:flex;flex-direction:column}
-.sr-card:first-child{border-left:1px solid rgba(255,255,255,.12)}
-.sr-card:hover{background:rgba(255,255,255,.04)}
-.sr-card .n{font-size:13px;letter-spacing:.15em;color:#F08B7A;font-weight:700}
-.sr-card h3{font-size:24px;font-weight:800;margin:14px 0 12px}
-.sr-card p{font-size:15px;flex:1}
-.sr-card .sy{margin-top:20px;font-size:13px;color:#8E949B;border-top:1px solid rgba(255,255,255,.12);padding-top:14px}
-.sr-foot{margin-top:48px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
-
-
-/* space tabs */
-.tabs{display:flex;border-bottom:1px solid var(--line);margin:40px 0 40px}
-.tabs button{border:0;background:none;padding:18px 28px;font:inherit;font-weight:700;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-1px}
-.tabs button.on{color:var(--ink);border-bottom-color:var(--red)}
-.panel{display:none;grid-template-columns:1.4fr 1fr;gap:56px;align-items:center}
-.panel.on{display:grid}
-.panel .ph{aspect-ratio:16/10}
-.panel h3{font-size:26px;font-weight:800}
-.panel ul{list-style:none;margin-top:20px;border-top:1px solid var(--line)}
-.panel li{padding:16px 0;border-bottom:1px solid var(--line);color:var(--ink);font-weight:500}
-
-/* doctors */
-.docs{background:var(--bg2)}
-.docgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px}
-.doc .ph{aspect-ratio:3/4}
-.doc .role{font-size:13px;color:var(--red);font-weight:700;letter-spacing:.08em;margin-top:20px}
-.doc h3{font-size:22px;font-weight:800;margin-top:4px}
-.doc p{color:var(--muted);font-size:14px}
-
-/* checkup */
-.pk{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border:1px solid var(--line)}
-.pkc{padding:40px 36px;border-right:1px solid var(--line);position:relative}
-.pkc:last-child{border-right:0}
-.pkc.best{background:var(--ink);color:#C3C7CC}
-.pkc.best h3{color:#fff}
-.pkc .lbl{position:absolute;top:0;right:0;background:var(--red);color:#fff;font-size:12px;font-weight:700;padding:6px 14px;letter-spacing:.08em}
-.pkc h3{font-size:22px;font-weight:800}
-.pkc .age{font-size:14px;color:var(--muted);margin-top:4px}
-.pkc.best .age{color:#AEB3B9}
-.pkc ul{list-style:none;margin:28px 0;font-size:15px}
-.pkc li{padding:10px 0;border-bottom:1px solid var(--line)}
-.pkc.best li{border-color:rgba(255,255,255,.14)}
-.pkc .price{font-weight:800;font-size:22px;color:var(--ink)}
-.pkc.best .price{color:#fff}
-
-/* news */
-.news .cols{display:grid;grid-template-columns:2fr 1fr;gap:56px;margin-top:56px}
-.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.case .ph{aspect-ratio:4/3}
-.case span{display:block;font-size:12px;color:var(--red);font-weight:700;letter-spacing:.1em;margin-top:16px}
-.case h4{margin-top:6px;font-size:16px;font-weight:700;line-height:1.5}
-.notice{list-style:none;border-top:2px solid var(--ink)}
-.notice li{padding:20px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;color:var(--ink);font-weight:500}
-.notice li span{color:var(--muted);font-size:13px;white-space:nowrap}
-
-/* location */
-.loc{background:var(--bg2)}
-.loc .grid{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;margin-top:56px;align-items:stretch}
-.loc .ph{min-height:420px}
-.loc .ph .pin{position:absolute;left:20px;bottom:20px;background:var(--ink);color:#fff;font-size:13px;font-weight:600;padding:10px 16px}
-.info dl{display:grid;grid-template-columns:96px 1fr;border-top:2px solid var(--ink)}
-.info dt,.info dd{padding:18px 0;border-bottom:1px solid var(--line)}
-.info dt{font-weight:700;color:var(--ink)}
-.info dd{color:var(--body)}
-.info .btns{display:flex;gap:8px;margin-top:28px;flex-wrap:wrap}
-.info .btn.dark{height:50px}
-
-footer{background:#0F1114;color:#8E949B;padding:72px 0 120px;font-size:14px}
-footer .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px}
-footer h5{color:#fff;font-size:14px;margin-bottom:12px;letter-spacing:.05em}
-footer .logo{color:#fff}
-footer .copy{margin-top:56px;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);font-size:12px}
-
-/* right quick menu (desktop) */
-.qm{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:55;display:flex;flex-direction:column;background:var(--ink);box-shadow:0 8px 30px rgba(0,0,0,.2)}
-.qm a{width:84px;padding:16px 0;text-align:center;color:#fff;font-size:12px;font-weight:600;border-bottom:1px solid rgba(255,255,255,.1)}
-.qm a:first-child{background:var(--red)}
-.qm svg{display:block;margin:0 auto 6px;width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.6}
-
-/* mobile bar */
-.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);grid-auto-flow:column;grid-auto-columns:1fr}
-.mbar a{text-align:center;padding:10px 0 12px;font-size:12px;font-weight:600;color:#fff}
-.mbar a.r{background:var(--red)}
-.mbar svg{display:block;margin:0 auto 4px;width:20px;height:20px;stroke:#fff;fill:none;stroke-width:1.6}
-
-/* designer notes */
-.note{position:relative}
-.qm.note{position:fixed} /* 퀵메뉴는 스크롤해도 화면에 고정 */
-.note[data-n]::after{content:attr(data-n);position:absolute;top:14px;left:14px;background:#fff3c4;color:#6b5300;border:1px solid #e9d37a;font-size:12px;font-weight:700;padding:4px 10px;z-index:20;pointer-events:none;letter-spacing:0}
-body.hide-notes .note[data-n]::after{display:none}
-/* public view: notes, toggle and unfinished (draft) parts appear only at ?preview */
-body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.preview) .draft{display:none!important}
-.toggle{position:fixed;left:16px;bottom:16px;z-index:70;background:#fff3c4;border:1px solid #e9d37a;padding:8px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
-
-@media (max-width:1100px){
-  nav.gnb{gap:0;font-size:15px}nav.gnb .m>a{padding:0 12px}
-  header .logo small{display:none}
-  .split .tx{padding:72px 48px}
-}
-@media (max-width:960px){
-  nav.gnb,.qm{display:none}
-  .split,.sr-head,.panel.on,.loc .grid,.news .cols{grid-template-columns:1fr}
-  .split .ph{min-height:360px;order:0!important}
-  .split .tx{padding:64px 32px}
-  .cards4,.docgrid,.sr-grid{grid-template-columns:1fr 1fr}
-  .quick .row{grid-template-columns:1fr 1fr}
-  .pk,.cases{grid-template-columns:1fr}
-  .pkc{border-right:0;border-bottom:1px solid var(--line)}
-  footer .fg{grid-template-columns:1fr}
-  section{padding:80px 0}
-  .feat{padding:0}
-}
-@media (max-width:640px){
-  .wrap{padding:0 16px}
-  .cards4,.cards3,.docgrid,.sr-grid{grid-template-columns:1fr}
-  .centers{display:none}
-  .mbar{display:grid}
-  .toggle{bottom:76px}
-  .split .tx{padding:56px 16px}
-}
-</style>
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 <script>if(/[?&]preview\b/.test(location.search))document.body.classList.add('preview')</script>
@@ -292,12 +29,12 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
   <div class="wrap hd">
     <a href="/" class="logo"><span class="mark"></span><span><b>으뜸동물의료센터</b><small>UT'TOM ANIMAL MEDICAL CENTER</small></span></a>
     <nav class="gnb">
-      <div class="m"><a href="#about">병원소개</a>
-        <div class="sub"><a class="soon" href="#about">인사말</a><a href="#about">병원소개</a><a class="soon" href="#about">장비소개</a></div></div>
-      <div class="m"><a class="soon" href="#doctors">진료안내</a>
-        <div class="sub"><a class="soon" href="#doctors">의료진소개</a><a class="soon" href="#doctors">수의사시간표</a></div></div>
-      <div class="m"><a href="#special">특화진료</a>
-        <div class="sub"><a href="#special">진료센터</a><a href="#heart">심장/신장센터</a><a href="#senior">종양센터</a><a href="#dental">치과센터</a><a href="#surgery">외과센터</a><a class="soon" href="#checkup">건강검진센터</a><a href="#cat">고양이센터</a></div></div>
+      <div class="m"><a href="about.html">병원소개</a>
+        <div class="sub"><a href="about.html#greeting">인사말</a><a href="about.html#intro">병원소개</a><a href="about.html#equipment">장비소개</a></div></div>
+      <div class="m"><a href="clinic.html">진료안내</a>
+        <div class="sub"><a href="clinic.html#doctors">의료진소개</a><a href="clinic.html#schedule">수의사시간표</a></div></div>
+      <div class="m"><a href="center.html">특화진료</a>
+        <div class="sub"><a href="center.html#general">진료센터</a><a href="center.html#heart">심장/신장센터</a><a href="center.html#oncology">종양센터</a><a href="center.html#dental">치과센터</a><a href="center.html#surgery">외과센터</a><a href="center.html#checkup">건강검진센터</a><a href="center.html#cat">고양이센터</a></div></div>
       <div class="m"><a class="soon" href="#news">진료케이스</a></div>
       <div class="m"><a class="soon" href="#news">소식</a></div>
     </nav>
@@ -318,7 +55,7 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
       <a href="#heart"><span><small>CARDIOLOGY</small><b>심장내과</b></span><i class="arrow"></i></a>
       <a href="#surgery"><span><small>SURGERY</small><b>외과센터</b></span><i class="arrow"></i></a>
       <a href="#dental"><span><small>DENTAL</small><b>치과센터</b></span><i class="arrow"></i></a>
-      <a class="soon" href="#checkup"><span><small>HEALTH CHECK</small><b>건강검진센터</b></span><i class="arrow"></i></a>
+      <a href="center.html#checkup"><span><small>HEALTH CHECK</small><b>건강검진센터</b></span><i class="arrow"></i></a>
     </div></div>
   </div>
 </section>
@@ -346,7 +83,7 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
   </div>
 </section>
 
-<section id="heart" class="feat note" data-n="⑤ 강점 1 · 심장내과 (진료 내용 확인 필요)">
+<section id="heart" class="feat note" data-n="⑤ 강점 1 · 심장내과 ">
   <div class="split">
     <div class="ph img" style="background-image:url('으뜸시안_assets/all/ppl-DSC04568.jpg');background-position:35% center"></div>
     <div class="tx">
@@ -354,11 +91,12 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
       <h2 class="sec">숨소리와 기침,<br>그냥 넘기지 마세요</h2>
       <p class="lead">심장 질환은 조기 진단과 꾸준한 관리가 중요합니다. 진단부터 약물 조절, 정기 재검까지 같은 의료진이 함께합니다.</p>
       <ol class="steps">
-        <li><i>01</i><div><b>정밀 진단</b><span>청진 · 흉부 X-ray · 심장 초음파 등<em class="draft"> (보유 장비 입력)</em></span></div></li>
+        <li><i>01</i><div><b>정밀 진단</b><span>청진 · 흉부 X-ray · 심장 초음파 · 혈액검사로 단계 평가</span></div></li>
         <li><i>02</i><div><b>단계별 치료 계획</b><span>질환 단계에 맞춘 약물 조절</span></div></li>
         <li><i>03</i><div><b>꾸준한 관리</b><span>정기 재검과 집에서의 호흡수 체크 안내</span></div></li>
       </ol>
-      <div class="tagrow"><span>이첨판폐쇄부전증</span><span>고양이 비대성심근병증</span><span class="draft">주요 질환 입력</span></div>
+      <div class="tagrow"><span>이첨판폐쇄부전증</span><span>고양이 비대성심근병증</span><span>폐수종</span><span>만성 신장병(SDMA)</span></div>
+      <a class="txtlink" href="center.html#heart">심장/신장센터 자세히 보기 <i class="arrow"></i></a>
     </div>
   </div>
 </section>
@@ -369,18 +107,19 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
     <div class="tx">
       <div class="eyebrow">Dental Center</div>
       <h2 class="sec">보이지 않는 치아 뿌리까지,<br>한 번의 촬영으로 확인합니다</h2>
-      <p class="lead">빼는 치료보다 살리는 치료를 먼저 고민합니다. 동물 치과 전용 CT로 정확히 진단하고, 신경치료 · 보철 같은 고난이도 치료까지 진행합니다. 치과 수술실은 개방형이라 원하시는 보호자님은 과정을 직접 보실 수 있습니다.</p>
+      <p class="lead">빼는 치료보다 살리는 치료를 먼저 고민합니다. 동물 치과 전용 CT로 정확히 진단하고, 신경치료 · 보철 같은 고난이도 치료까지 진행합니다. 치과 수술실은 외과 수술실과 분리해 감염 위험을 줄였습니다.</p>
       <div class="stats">
-        <div class="stat"><b>20초</b><span>치과 CT 촬영 시간</span></div>
+        <div class="stat"><b>인천 최초</b><span>동물 전용 치과 CT(MyVet CT-D)</span></div>
         <div class="stat"><b>전체 치아</b><span>한 번의 촬영으로 확인</span></div>
-        <div class="stat"><b>개방형</b><span>보호자 참관 가능한 치과 수술실</span></div>
+        <div class="stat"><b>전용 수술실</b><span>외과와 분리된 치과 수술실</span></div>
         <div class="stat"><b>신경치료 · 보철</b><span>치아를 살리는 치료</span></div>
       </div>
+      <a class="txtlink" href="center.html#dental">치과센터 자세히 보기 <i class="arrow"></i></a>
     </div>
   </div>
 </section>
 
-<section id="surgery" class="feat gray note" data-n="⑦ 강점 3 · 고난이도 외과 (대표 수술 확인 필요)">
+<section id="surgery" class="feat gray note" data-n="⑦ 강점 3 · 고난이도 외과">
   <div class="split">
     <div class="ph img" style="background-image:url('으뜸시안_assets/all/ppl-DSC04617.jpg')"></div>
     <div class="tx">
@@ -390,9 +129,10 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
       <ol class="steps">
         <li><i>01</i><div><b>수술 전 정밀 평가</b><span>전신 상태를 확인하고 수술 계획을 세웁니다</span></div></li>
         <li><i>02</i><div><b>멸균 수술실 · C-arm</b><span>수술 중 실시간으로 뼈와 고정 상태를 확인합니다</span></div></li>
-        <li><i>03</i><div><b>수술 후 관리</b><span>입원 케어와 회복 안내<em class="draft"> (내용 입력)</em></span></div></li>
+        <li><i>03</i><div><b>수술 후 관리</b><span>다중 진통 · 5분 단위 마취 모니터링, 24시 입원 케어</span></div></li>
       </ol>
-      <div class="tagrow"><span>슬개골 탈구</span><span>십자인대 파열</span><span>골절</span><span class="draft">대표 수술 입력</span></div>
+      <div class="tagrow"><span>슬개골 탈구</span><span>십자인대 파열</span><span>골절</span><span>디스크</span><span>담낭 절제</span><span>폐엽 절제</span></div>
+      <a class="txtlink" href="center.html#surgery">외과센터 자세히 보기 <i class="arrow"></i></a>
     </div>
   </div>
 </section>
@@ -446,7 +186,7 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
     <div class="panel" id="b1">
       <div class="ph img" style="background-image:url('으뜸시안_assets/all/int-DSC04680.jpg')"></div>
       <div><h3>지하 1층 · 수술센터와 고양이센터</h3>
-        <ul><li>개방형 치과 수술실</li><li>멸균 외과 수술실 · C-arm</li><li>X-ray실 (건강검진)</li><li>고양이센터 · 고양이 전용 대기실</li></ul></div>
+        <ul><li>치과 전용 수술실 · 치과 CT</li><li>멸균 외과 수술실 · C-arm</li><li>X-ray실 (건강검진)</li><li>고양이센터 · 고양이 전용 대기실</li></ul></div>
     </div>
   </div>
 </section>
