@@ -80,13 +80,9 @@ nav.gnb .sub a:hover{background:rgba(0,0,0,.12)}
 #soonMsg{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%) scale(.96);background:rgba(20,20,20,.92);color:#fff;padding:26px 40px;text-align:center;font-size:16px;line-height:1.6;z-index:200;opacity:0;visibility:hidden;transition:.25s;pointer-events:none}
 #soonMsg b{display:block;font-size:19px;margin-bottom:4px}
 #soonMsg.on{opacity:1;visibility:visible;transform:translate(-50%,-50%) scale(1)}
-.hd-r{display:flex;align-items:center;gap:20px}
-.hd-r .tel{font-weight:700;color:#fff;font-size:15px}
-header.solid .hd-r .tel{color:var(--ink)}
-.hd-r .btn{height:44px;padding:0 20px}
-.logo,.logo b,.logo small,nav.gnb a,.hd-r .tel,.hd-r .btn{white-space:nowrap}
+.logo,.logo b,.logo small,nav.gnb a{white-space:nowrap}
 .hd{gap:24px}
-@media (max-width:1280px){nav.gnb .m>a{padding:0 16px}.hd-r .tel{display:none}}
+@media (max-width:1280px){nav.gnb .m>a{padding:0 16px}}
 
 /* hero */
 .hero{position:relative;height:calc(100vh - 84px - 36px);min-height:640px;margin-top:-84px;color:#fff;overflow:hidden;display:flex;align-items:center}
@@ -265,7 +261,7 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
   .split .tx{padding:72px 48px}
 }
 @media (max-width:960px){
-  nav.gnb,.hd-r .tel,.qm{display:none}
+  nav.gnb,.qm{display:none}
   .split,.sr-head,.panel.on,.loc .grid,.news .cols{grid-template-columns:1fr}
   .split .ph{min-height:360px;order:0!important}
   .split .tx{padding:64px 32px}
@@ -281,7 +277,6 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
   .wrap{padding:0 16px}
   .cards4,.cards3,.docgrid,.sr-grid{grid-template-columns:1fr}
   .centers{display:none}
-  .hd-r .btn{display:none}
   .mbar{display:grid}
   .toggle{bottom:76px}
   .split .tx{padding:56px 16px}
@@ -306,7 +301,6 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
       <div class="m"><a class="soon" href="#news">진료케이스</a></div>
       <div class="m"><a class="soon" href="#news">소식</a></div>
     </nav>
-    <div class="hd-r"><a class="tel" href="tel:032-713-4904">032-713-4904</a><a class="btn red" href="#loc">진료 예약</a></div>
   </div>
 </header>
 
@@ -430,7 +424,7 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
     </div>
     <div class="sr-foot">
       <p class="lead">노령동물은 증상이 늦게 나타납니다. 7살이 넘었다면 정기 검진을 권합니다.</p>
-      <a class="btn red draft" href="#checkup">노령 정밀 검진 보기 <i class="arrow"></i></a><a class="btn red" href="tel:032-713-4904">노령동물 진료 상담 · 032-713-4904</a>
+      <a class="btn red draft" href="#checkup">노령 정밀 검진 보기 <i class="arrow"></i></a>
     </div>
   </div>
 </section>
