@@ -497,3 +497,9 @@ ol.pills li:nth-child(even)::before{background:#DCDCDC}
 .floor .ph{border-radius:24px}
 .loc .ph{border-radius:24px}
 .hero h1 .nw{white-space:nowrap}
+/* 헤더 로고 이미지 (투명 헤더: 흰색, 흰 헤더: 원본) */
+.logo img{display:block;height:30px;width:auto}
+.logo .lg-d{display:none}
+header.solid .logo .lg-w{display:none}
+header.solid .logo .lg-d{display:block}
+@media (max-width:640px){.logo img{height:24px}}
