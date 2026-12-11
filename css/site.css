@@ -429,3 +429,70 @@ body:not(.preview) .note[data-n]::after,body:not(.preview) .toggle,body:not(.pre
 .sub-sec.dark .intro .sub,.sub-sec.dark .intro h2,.sub-sec.dark .intro .txt b{color:#fff}
 .sub-sec.dark .intro .txt{color:#C3C7CC}
 @media (max-width:640px){.intro .txt br{display:none}.intro .burst{width:72px;height:72px;margin:40px auto}.intro-ph{margin:48px 0 56px}}
+
+/* 새 배열: 가운데 섹션 제목 · 교차 배치 · 번호 알약 · 둥근 카드 */
+.gap{height:110px}
+.stitle{text-align:center;max-width:920px;margin:0 auto 60px;word-break:keep-all}
+.stitle .s{font-size:clamp(17px,1.8vw,24px);font-weight:400;color:#555;letter-spacing:-.01em}
+.stitle h2{font-size:clamp(28px,3.4vw,44px);font-weight:800;color:var(--ink);letter-spacing:-.025em;line-height:1.25;margin-top:8px}
+.stitle .l{margin-top:24px;font-size:clamp(15px,1.4vw,18px);line-height:1.9;color:#555}
+.cquote{text-align:center;max-width:920px;margin:0 auto 110px;font-size:clamp(18px,1.9vw,24px);font-weight:600;line-height:1.7;color:#333;word-break:keep-all}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;margin-bottom:110px}
+.frow:last-child{margin-bottom:0}
+.frow .ph{aspect-ratio:4/3;border-radius:28px}
+.frow.rev .ph{order:-1}
+.frow.rev .tx{text-align:right}
+.frow .tx .s{font-size:clamp(20px,2.2vw,30px);font-weight:400;color:var(--ink);letter-spacing:-.02em;line-height:1.3}
+.frow .tx h3{font-size:clamp(24px,2.6vw,34px);font-weight:800;color:var(--ink);letter-spacing:-.025em;line-height:1.3;margin:4px 0 22px}
+.frow .tx>p{font-size:clamp(15px,1.3vw,17px);line-height:1.85;color:#555;word-break:keep-all}
+.frow .more-link{margin-top:28px}
+ol.pills{list-style:none;counter-reset:pl;display:grid;gap:10px;margin-top:30px;max-width:460px;padding:0;border:0}
+.frow.rev ol.pills{margin-left:auto}
+ol.pills li{counter-increment:pl;display:flex;align-items:center;gap:12px;background:#F7ECE8;border-radius:999px;padding:8px 20px 8px 8px;font-size:15px;font-weight:600;color:var(--ink);text-align:left;border:0;line-height:1.45}
+ol.pills li:nth-child(even){background:#F2F2F2}
+ol.pills li::before{content:counter(pl,decimal-leading-zero);position:static;flex:none;width:32px;height:32px;border-radius:50%;background:#EBC2B5;color:var(--ink);display:grid;place-items:center;font-size:13px;font-weight:800}
+ol.pills li:nth-child(even)::before{background:#DCDCDC}
+.pcards{display:grid;grid-template-columns:repeat(var(--n,4),1fr);gap:20px;counter-reset:pcn}
+.pc{counter-increment:pcn;background:var(--bg2);border-radius:24px;padding:34px 30px 36px;word-break:keep-all}
+.sub-sec.gray .pc{background:#fff}
+.pc .ph{aspect-ratio:4/3;border-radius:16px;margin:-12px -10px 24px}
+.pc .no::before{content:counter(pcn,decimal-leading-zero)}
+.pc .no{display:inline-grid;place-items:center;min-width:48px;height:30px;padding:0 12px;border-radius:999px;background:#F0D3C9;color:var(--ink);font-weight:800;font-size:13px}
+.pc h3{font-size:20px;font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.4;margin:18px 0 10px}
+.pc p{font-size:15px;line-height:1.8;color:#666}
+.pc .ft{margin-top:14px;padding-top:14px;border-top:1px solid rgba(0,0,0,.08);font-size:14px;font-weight:600;color:var(--red)}
+.ctags .tagrow{justify-content:center;margin-top:0}
+.ctags .tagrow span{border-radius:999px;padding:8px 18px}
+.band{margin-top:110px;text-align:center;background:var(--bg2);border-radius:28px;padding:56px 32px}
+.band .s{font-size:clamp(17px,1.8vw,22px);color:#555}
+.band h3{font-size:clamp(24px,2.8vw,36px);font-weight:800;color:var(--ink);margin-top:6px;letter-spacing:-.02em}
+/* 어두운 섹션 */
+.sub-sec.dark .stitle .s,.sub-sec.dark .stitle .l,.sub-sec.dark .frow .tx>p{color:#AEB3B9}
+.sub-sec.dark .stitle h2,.sub-sec.dark .frow .tx .s,.sub-sec.dark .frow .tx h3,.sub-sec.dark .cquote{color:#fff}
+.sub-sec.dark ol.pills li{background:rgba(255,255,255,.08);color:#fff}
+.sub-sec.dark ol.pills li::before{background:rgba(255,255,255,.18);color:#fff}
+.sub-sec.dark .pc{background:rgba(255,255,255,.05)}
+.sub-sec.dark .pc h3{color:#fff}
+.sub-sec.dark .pc p{color:#AEB3B9}
+/* 장비 소개의 번호 알약 */
+.eq .tx ol.pills{margin-top:22px}
+@media (max-width:1100px){.pcards{grid-template-columns:repeat(min(var(--n,4),2),1fr)}}
+@media (max-width:960px){
+  .frow{grid-template-columns:1fr;gap:32px;margin-bottom:80px}
+  .frow .ph,.frow.rev .ph{order:-1}
+  .frow.rev .tx{text-align:left}.frow.rev ol.pills{margin-left:0}
+  .gap{height:80px}.cquote{margin-bottom:80px}.band{margin-top:80px}
+}
+@media (max-width:640px){
+  .pcards{grid-template-columns:1fr}
+  .stitle{margin-bottom:40px}.stitle .l br,.cquote br{display:none}
+  .frow .ph{border-radius:20px}
+}
+/* 의료진 · 인증 카드도 둥글게 */
+.dr{border-top:0;border-radius:24px}
+.sub-sec:not(.gray) .dr{background:var(--bg2)}
+.dr .role{display:inline-block;align-self:flex-start;background:#F0D3C9;color:var(--ink);border-radius:999px;padding:4px 12px}
+.cert{border:0;border-radius:24px;background:var(--bg2);text-align:center}
+.sub-sec.gray .cert{background:#fff}
+.floor .ph{border-radius:24px}
+.loc .ph{border-radius:24px}
