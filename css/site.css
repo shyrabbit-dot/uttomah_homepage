@@ -496,3 +496,4 @@ ol.pills li:nth-child(even)::before{background:#DCDCDC}
 .sub-sec.gray .cert{background:#fff}
 .floor .ph{border-radius:24px}
 .loc .ph{border-radius:24px}
+.hero h1 .nw{white-space:nowrap}
