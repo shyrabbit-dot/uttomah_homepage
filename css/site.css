@@ -504,3 +504,5 @@ ol.pills li:nth-child(even)::before{background:#DCDCDC}
 header.solid .logo .lg-w{display:none}
 header.solid .logo .lg-d{display:block}
 @media (max-width:640px){.logo img{height:18px}}
+.stitle .l.xb{font-weight:800;color:var(--ink);text-align:center}
+.sub-sec.dark .stitle .l.xb{color:#fff}
