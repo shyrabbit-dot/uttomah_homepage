@@ -506,3 +506,4 @@ header.solid .logo .lg-d{display:block}
 @media (max-width:640px){.logo img{height:18px}}
 .stitle .l.xb{font-weight:800;color:var(--ink);text-align:center}
 .sub-sec.dark .stitle .l.xb{color:#fff}
+.frow .ph[style*="greenvet-plaque"]{aspect-ratio:1/1;width:100%;max-width:480px;justify-self:center;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.14),0 2px 6px rgba(0,0,0,.08)}
