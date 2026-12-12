@@ -507,3 +507,7 @@ header.solid .logo .lg-d{display:block}
 .stitle .l.xb{font-weight:800;color:var(--ink);text-align:center}
 .sub-sec.dark .stitle .l.xb{color:#fff}
 .frow .ph[style*="greenvet-plaque"]{aspect-ratio:1/1;width:100%;max-width:480px;justify-self:center;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.14),0 2px 6px rgba(0,0,0,.08)}
+.band .d{margin-top:16px;font-size:clamp(15px,1.4vw,17px);line-height:1.85;color:#555;word-break:keep-all}
+.band.vh{margin-top:80px}
+.band.vh .txtlink{margin-top:22px}
+@media (max-width:640px){.band .d br{display:none}}
