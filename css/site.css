@@ -514,3 +514,32 @@ header.solid .logo .lg-d{display:block}
 .who .av{flex:none;width:84px;height:84px;border-radius:50%;background-size:cover;background-position:center;box-shadow:0 0 0 3px rgba(255,255,255,.12)}
 @media (max-width:640px){.who .av{width:64px;height:64px}}
 .frow .ph[style*="dental-cbct-3d"]{border:2px solid rgba(255,255,255,.9)}
+/* 모바일 메뉴 */
+.mtoggle,nav.gnb .mfoot{display:none}
+@media (max-width:960px){
+  .mtoggle{display:flex;position:relative;z-index:3;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:0;cursor:pointer;color:#fff;margin-right:-10px;padding:0}
+  header.solid .mtoggle{color:var(--ink)}
+  .mtoggle span,.mtoggle span::before,.mtoggle span::after{display:block;width:22px;height:2px;background:currentColor;border-radius:2px;transition:.25s}
+  .mtoggle span{position:relative}
+  .mtoggle span::before,.mtoggle span::after{content:"";position:absolute;left:0}
+  .mtoggle span::before{top:-7px}.mtoggle span::after{top:7px}
+  .hd .logo{position:relative;z-index:3}
+  body.nav-open .hd::before{content:"";position:fixed;left:0;right:0;top:0;height:84px;background:#15181c;border-bottom:1px solid rgba(255,255,255,.08);z-index:2}
+  body.nav-open{overflow:hidden}
+  body.nav-open .mtoggle{color:#fff}
+  body.nav-open .mtoggle span{background:transparent}
+  body.nav-open .mtoggle span::before{top:0;transform:rotate(45deg)}
+  body.nav-open .mtoggle span::after{top:0;transform:rotate(-45deg)}
+  body.nav-open header .logo .lg-w{display:block}
+  body.nav-open header .logo .lg-d{display:none}
+  body.nav-open .strip{display:none}
+  body.nav-open nav.gnb{display:flex;position:fixed;inset:0;z-index:1;flex-direction:column;align-items:stretch;gap:0;background:#15181c;color:#fff;padding:96px 24px 110px;overflow-y:auto;font-size:20px}
+  body.nav-open nav.gnb .m{display:block;border-bottom:1px solid rgba(255,255,255,.1)}
+  body.nav-open nav.gnb .m>a{display:block;padding:18px 2px;font-weight:700;background:none!important;color:#fff}
+  body.nav-open nav.gnb .sub{position:static;opacity:1;visibility:visible;transform:none;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0 0 16px;display:flex;flex-wrap:wrap;gap:8px;min-width:0}
+  body.nav-open nav.gnb .sub a{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500;color:#d6d8db}
+  body.nav-open nav.gnb .sub a:last-child{border-bottom:1px solid rgba(255,255,255,.22)}
+  body.nav-open nav.gnb .mfoot{display:flex;flex-direction:column;gap:6px;margin-top:28px}
+  body.nav-open nav.gnb .mfoot a{font-size:24px;font-weight:800;color:#fff}
+  body.nav-open nav.gnb .mfoot span{font-size:14px;color:#9aa0a6}
+}

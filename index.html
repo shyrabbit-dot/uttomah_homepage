@@ -18,7 +18,7 @@
 <meta name="format-detection" content="telephone=no">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VeterinaryCare","name":"으뜸동물의료센터","alternateName":"UT'TOM ANIMAL MEDICAL CENTER","url":"https://uttomah.com/","image":"https://uttomah.com/%EC%9C%BC%EB%9C%B8%EC%8B%9C%EC%95%88_assets/all/int-DSC04705.jpg","telephone":"+82-32-713-4904","address":{"@type":"PostalAddress","streetAddress":"미추홀대로 662 (주안동) 1층·지하 1층","addressLocality":"미추홀구","addressRegion":"인천광역시","addressCountry":"KR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"21:00"}]}</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="css/site.css?v=6fd0664">
+<link rel="stylesheet" href="css/site.css?v=m1213">
 </head>
 <body>
 <script>if(/[?&]preview\b/.test(location.search))document.body.classList.add('preview')</script>
@@ -28,7 +28,7 @@
 <header id="hd">
   <div class="wrap hd">
     <a href="/" class="logo"><img class="lg-w" src="img/logo-white.png" alt="으뜸동물의료센터" width="177" height="20"><img class="lg-d" src="img/logo.png" alt="" width="177" height="20"></a>
-    <nav class="gnb">
+    <nav class="gnb" id="gnb" onclick="if(event.target.closest('a'))document.body.classList.remove('nav-open')">
       <div class="m"><a href="about.html">으뜸 소개</a>
         <div class="sub"><a href="about.html#value">으뜸의 특별함</a><a href="about.html#doctors">의료진소개</a><a href="about.html#equipment">장비소개</a><a href="about.html#location">오시는 길</a><a href="about.html#hours">운영안내</a></div></div>
       <div class="m"><a href="heart.html">심장센터</a></div>
@@ -38,7 +38,9 @@
       <div class="m"><a href="surgery.html">외과수술센터</a></div>
       <div class="m"><a href="checkup.html">건강검진센터</a></div>
       <div class="m"><a href="cat.html">고양이센터</a></div>
+      <div class="mfoot"><a href="tel:032-713-4904">032-713-4904</a><span>연중무휴 · 접수 마감 오후 8시 30분</span></div>
     </nav>
+    <button class="mtoggle" type="button" aria-label="메뉴" aria-controls="gnb" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.body.classList.toggle('nav-open'))"><span></span></button>
   </div>
 </header>
 
