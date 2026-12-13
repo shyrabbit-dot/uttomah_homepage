@@ -513,3 +513,4 @@ header.solid .logo .lg-d{display:block}
 @media (max-width:640px){.band .d br{display:none}}
 .who .av{flex:none;width:84px;height:84px;border-radius:50%;background-size:cover;background-position:center;box-shadow:0 0 0 3px rgba(255,255,255,.12)}
 @media (max-width:640px){.who .av{width:64px;height:64px}}
+.frow .ph[style*="dental-cbct-3d"]{border:2px solid rgba(255,255,255,.9)}
