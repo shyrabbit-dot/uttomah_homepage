@@ -15,7 +15,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="format-detection" content="telephone=no">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="css/site.css?v=m1213">
+<link rel="stylesheet" href="css/site.css?v=g1217">
 </head>
 <body>
 <script>if(/[?&]preview\b/.test(location.search))document.body.classList.add('preview')</script>
@@ -48,7 +48,7 @@
     <div class="crumb"><a href="index.html">홈</a> &nbsp;/&nbsp; 치과센터</div>
   </div>
 </section>
-<nav class="lnb"><div class="wrap"><a href="#intro" class="on">소개</a><a href="#scaling">스케일링</a><a href="#extraction">발치</a><a href="#cat-dental">고양이치과</a><a href="#endo">신경/보철치료</a><a href="#perio" class="soon">치주치료</a><a href="#oral-surgery" class="soon">구강외과</a></div></nav>
+<nav class="lnb glass"><div class="wrap"><a href="#intro" class="on">소개</a><a href="#scaling">스케일링</a><a href="#extraction">발치</a><a href="#cat-dental">고양이치과</a><a href="#endo">신경/보철치료</a><a href="#perio" class="soon">치주치료</a><a href="#oral-surgery" class="soon">구강외과</a></div></nav>
 
 <section id="intro" class="sub-sec dark"><div class="wrap center-sec">
 <div class="intro"><p class="sub">인천지역 최초 동물 치과 전용 CT</p><h2>으뜸 치과센터</h2><p class="txt">인천지역 최초 <b>동물 치과 전용 CT</b>를 도입하여 정확히 진단하고, <br><b>신경치료 · 보철 같은 고난이도 치료</b>까지 진행합니다. <br>타 병원 의뢰 <b>고난이도 치과와 구강외과 치료</b>를 전문적으로 진행합니다.</p><div class="who"><span class="av" style="background-image:url('으뜸시안_assets/all/dr-kang-face.jpg')"></span><div><div class="k">치과 전담</div><b>강지아 원장</b> <span>한국수의치과협회 정회원</span></div></div></div><div class="ph img intro-ph" style="background-image:url('으뜸시안_assets/all/dental-ct.jpg');background-position:40% center"></div>
@@ -111,6 +111,8 @@ const lnbLinks=[...document.querySelectorAll('.lnb a[href^="#"]')];
 const secs=lnbLinks.map(a=>document.querySelector(a.getAttribute('href')));
 const mark=()=>{if(!lnbLinks.length)return;let cur=0;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<200)cur=i});lnbLinks.forEach((a,i)=>a.classList.toggle('on',i===cur))};
 addEventListener('scroll',mark,{passive:true});mark();
+// 투명 하위 메뉴: 상단에 붙으면 배경을 진하게
+const gl=document.querySelector('.lnb.glass');const stick=()=>{if(gl)gl.classList.toggle('stuck',gl.getBoundingClientRect().top<=hd.offsetHeight+1)};addEventListener('scroll',stick,{passive:true});stick();
 // 아직 내용이 없는 메뉴: 공개 주소에서는 '준비 중입니다' 안내 (?preview 에서는 그대로 이동)
 const soon=document.createElement('div');soon.id='soonMsg';soon.setAttribute('role','status');
 soon.innerHTML='<b>준비 중입니다</b>더 알찬 내용으로 곧 찾아뵙겠습니다.';document.body.appendChild(soon);

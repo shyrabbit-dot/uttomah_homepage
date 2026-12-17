@@ -543,3 +543,11 @@ header.solid .logo .lg-d{display:block}
   body.nav-open nav.gnb .mfoot a{font-size:24px;font-weight:800;color:#fff}
   body.nav-open nav.gnb .mfoot span{font-size:14px;color:#9aa0a6}
 }
+/* 투명 하위 메뉴 (치과센터) */
+.lnb.glass{height:64px;margin-top:-64px;background:rgba(15,17,20,.35);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.16);transition:background .25s}
+.lnb.glass .wrap{height:100%}
+.lnb.glass a{display:flex;align-items:center;padding:0 26px;color:rgba(255,255,255,.72)}
+.lnb.glass a:hover,.lnb.glass a.on{color:#fff}
+.lnb.glass.stuck{background:rgba(21,24,28,.88)}
+.sub-hero:has(+ .lnb.glass) .wrap{padding-bottom:128px}
+@media (max-width:640px){.lnb.glass a{padding:0 16px;font-size:14px}}
