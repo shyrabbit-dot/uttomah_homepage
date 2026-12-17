@@ -15,7 +15,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="format-detection" content="telephone=no">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="css/site.css?v=g1217">
+<link rel="stylesheet" href="css/site.css?v=d1217">
 </head>
 <body>
 <script>if(/[?&]preview\b/.test(location.search))document.body.classList.add('preview')</script>
@@ -109,15 +109,69 @@
 <section id="doctors" class="sub-sec gray">
   <div class="wrap">
     <div class="stitle"><h2>의료진소개</h2></div>
-    <div class="drs">
-      <div class="dr lead-dr"><div class="role">심장 · 심화 내과</div><h3>류승욱<small>대표원장</small></h3><div class="fld">심장병 진단 · 약물 조절, 노령 환자 심화 내과, 수술 전 심장 평가</div><ul><li>건국대학교 수의내과학 석사</li><li>한국수의순환기학회 학술위원</li><li>한국수의심장협회(KAVC) 정회원</li><li>반려동물 표적항암 연구</li></ul></div>
-      <div class="dr lead-dr"><div class="role">외과센터</div><h3>신서현<small>외과 과장</small></h3><div class="fld">디스크 · 정형외과 · 종양 · 재수술 등 고난도 외과 수술</div><ul><li>수의사 국가고시 수석 합격, 외과 석사</li><li>대한수의신경학회 이사</li><li>수의사 대상 수술 실습 강사 (신경외과 · 연부조직 · 골절 · 슬개골)</li><li>사람 신경외과 의사 대상 척추 수술 교육 과정 해부학 강의 (2025)</li></ul></div>
-      <div class="dr lead-dr"><div class="role">치과센터</div><h3>강지아<small>원장</small></h3><div class="fld">스케일링부터 발치 · 전발치, 신경치료 · 보철(크라운)까지 치과 진료 전담</div><ul><li>동물의료센터 치과 과장 출신</li><li>한국수의치과협회 정회원</li><li>수의사 대상 치과 진료 강의</li><li>고양이 진료 · 고양이 치과 (궁디팡팡 캣페스타 보호자 강의)</li></ul></div>
-      <div class="dr"><div class="role">내과</div><h3>원형석<small>수의사</small></h3><div class="fld">내과 진료</div><ul><li>대학 내과 실험실 연구원</li><li>동물의료센터 인턴 · 진료수의사</li></ul></div>
-      <div class="dr"><div class="role">내과 · 영양</div><h3>이다은<small>수의사</small></h3><div class="fld">내과 진료와 영양 관리</div><ul><li>대학 부속 동물병원 임상 로테이션</li><li>헌혈센터 교육 과정 수료</li><li>수의영양학 컨퍼런스 참여</li></ul></div>
-      <div class="dr"><div class="role">내과 · 행동</div><h3>조은주<small>수의사</small></h3><div class="fld">두려움과 스트레스를 줄이는 진료</div><ul><li>Fear Free 과정 수료</li><li>행동학 워크숍</li><li>수의영양학회 심화 세미나</li></ul></div>
-      <div class="dr"><div class="role">응급 · 내과</div><h3>김대한<small>수의사</small></h3><div class="fld">응급 처치와 내과 진료</div><ul><li>호흡곤란 응급 처치 · 산소치료 세미나</li><li>수액 치료 세미나</li><li>구토 · 설사 환자 임상 접근 세미나</li></ul></div>
-    </div>
+    <div class="drs2"><a href="#dr-ryu" class="drc" role="button" onclick="event.preventDefault();document.getElementById('dr-ryu').showModal()" aria-haspopup="dialog">
+        <span class="ph"><span class="clip"><img src="img/doctors/ryu.webp" alt="류승욱 대표원장" loading="lazy"></span></span>
+        <span class="info"><span><small>심장내과 · 대표원장</small><b>류승욱</b></span><i aria-hidden="true">→</i></span></a>
+<a href="#dr-kang" class="drc" role="button" onclick="event.preventDefault();document.getElementById('dr-kang').showModal()" aria-haspopup="dialog">
+        <span class="ph"><span class="clip"><img src="img/doctors/kang.webp" alt="강지아 원장" loading="lazy"></span></span>
+        <span class="info"><span><small>치과 · 원장</small><b>강지아</b></span><i aria-hidden="true">→</i></span></a>
+<a href="#dr-shin" class="drc" role="button" onclick="event.preventDefault();document.getElementById('dr-shin').showModal()" aria-haspopup="dialog">
+        <span class="ph"><span class="clip"><img src="img/doctors/shin.webp" alt="신서현 외과과장" loading="lazy"></span></span>
+        <span class="info"><span><small>외과과장</small><b>신서현</b></span><i aria-hidden="true">→</i></span></a>
+<a href="#dr-won" class="drc" role="button" onclick="event.preventDefault();document.getElementById('dr-won').showModal()" aria-haspopup="dialog">
+        <span class="ph"><span class="clip"><img src="img/doctors/won.webp" alt="원형석 수의사" loading="lazy"></span></span>
+        <span class="info"><span><small>내과 · 수의사</small><b>원형석</b></span><i aria-hidden="true">→</i></span></a>
+<a href="#dr-lee" class="drc" role="button" onclick="event.preventDefault();document.getElementById('dr-lee').showModal()" aria-haspopup="dialog">
+        <span class="ph"><span class="clip"><img src="img/doctors/lee.webp" alt="이다은 수의사" loading="lazy"></span></span>
+        <span class="info"><span><small>수의사</small><b>이다은</b></span><i aria-hidden="true">→</i></span></a>
+<a href="#dr-kim" class="drc" role="button" onclick="event.preventDefault();document.getElementById('dr-kim').showModal()" aria-haspopup="dialog">
+        <span class="ph"><span class="clip"><img src="img/doctors/kim.webp" alt="김대한 수의사" loading="lazy"></span></span>
+        <span class="info"><span><small>수의사</small><b>김대한</b></span><i aria-hidden="true">→</i></span></a>
+<a href="#dr-cho" class="drc" role="button" onclick="event.preventDefault();document.getElementById('dr-cho').showModal()" aria-haspopup="dialog">
+        <span class="ph"><span class="clip"><img src="img/doctors/cho.webp" alt="조은주 수의사" loading="lazy"></span></span>
+        <span class="info"><span><small>수의사</small><b>조은주</b></span><i aria-hidden="true">→</i></span></a></div>
+<dialog class="drpop" id="dr-ryu" aria-label="류승욱 대표원장" onclick="if(event.target===this)this.close()">
+      <div class="pv"><img src="img/doctors/ryu.webp" alt="" loading="lazy"></div>
+      <div class="pt"><button type="button" class="x" onclick="this.closest('dialog').close()" aria-label="닫기"></button>
+        <div class="qmark">&ldquo;</div><p class="q"><em>심장내과 전문</em><br>심장질환, 정확한 진단이 가장 중요합니다.</p>
+        <div class="nm"><b>류승욱</b><span>대표원장</span></div><div class="blk"><span class="pill">약력</span><ul><li>건국대학교 수의내과학 석사과정</li><li>한국수의심장협회(KAVC) 정회원</li><li>한국수의순환기학회(KVCC) 학술위원</li><li>수의순환기학회 정회원</li><li>대학수의사회 정회원</li><li>인천광역시수의사회 정회원</li></ul><hr><ul><li>충현동물병원 진료수의사</li><li>양천종합동물병원 진료수의사</li><li>젠틀리동물의료센터 부원장</li><li>달래동물의료센터 부원장</li></ul><hr><ul><li>인천시수의사회 심화세미나 수료</li><li>한국수의심장협회 세미나 수료</li></ul></div></div>
+    </dialog>
+<dialog class="drpop" id="dr-kang" aria-label="강지아 원장" onclick="if(event.target===this)this.close()">
+      <div class="pv"><img src="img/doctors/kang.webp" alt="" loading="lazy"></div>
+      <div class="pt"><button type="button" class="x" onclick="this.closest('dialog').close()" aria-label="닫기"></button>
+        <div class="qmark">&ldquo;</div><p class="q"><em>고난이도 치과치료 전문</em><br>어려운 치과 환자, 으뜸에서 책임지겠습니다.</p>
+        <div class="nm"><b>강지아</b><span>원장</span></div><div class="blk"><span class="pill">약력</span><ul><li>한국수의치과협회 정회원</li><li>한국고양이수의사회 정회원</li></ul><hr><ul><li>24시글로리동물병원 내과과장</li></ul><hr><ul><li>한국고양이수의사회 컨퍼런스 수료</li><li>인천시수의사회 세미나 수료</li><li>마취 및 통증 심화 세미나 수료</li><li>강아지, 고양이 동물행동의학 세미나 수료</li><li>심장초음파, 복부초음파 세미나 수료</li></ul></div></div>
+    </dialog>
+<dialog class="drpop" id="dr-shin" aria-label="신서현 외과과장" onclick="if(event.target===this)this.close()">
+      <div class="pv"><img src="img/doctors/shin.webp" alt="" loading="lazy"></div>
+      <div class="pt"><button type="button" class="x" onclick="this.closest('dialog').close()" aria-label="닫기"></button>
+        <div class="qmark">&ldquo;</div><p class="q"><em>고난이도 외과 수술 전문</em><br>환자의 안전이 최우선, 건강한 내일을 선물하겠습니다.</p>
+        <div class="nm"><b>신서현</b><span>외과과장</span></div><div class="blk"><span class="pill">약력</span><ul><li>대한수의신경학회(KSVNN) 이사</li><li>62회 국가고시 전북대학교 수석</li><li>전북대학교 수의외과학 학부 연구원</li><li>전북대학교 수의외과학 full time 석사 졸업</li><li>HLB바이오스텝 전문 연구요원</li></ul><hr><ul><li>페톰스동물병원 외과 원장</li><li>24시스카이동물메디컬센터 동물병원 야간 응급 과장</li><li>오케이동물메디컬센터 외과 과장</li><li>모모동물의료센터 외과 과장</li><li>온담동물의료센터 동물병원 외과 고문</li></ul></div><div class="blk"><span class="pill">교육 및 연수</span><ul><li>2019 AO Principles of Small Animal Fracture Management</li><li>2019 AO Masters Course: TPLO</li><li>2019 25th FECAVA at Saint Petersburg</li><li>2019 전북대학교 SASEC 구강외과 코스</li><li>2019 전북대학교 SASEC 소동물 골절 코스</li><li>2023 한국수의외과학회 학술대회</li><li>2024 Karl Stortz 흉복강경 워크샵</li></ul></div><div class="blk"><span class="pill">강의 활동</span><ul><li>2020 ONHEAL 소동물 신경외과 코스 – Table Instructor</li><li>2022 Soft tissue live course – Course Instructor</li><li>2023 서울 우리들동물메디컬센터 골절 치료 기초 코스 – Table Instructor</li><li>2023 서울 우리들동물메디컬센터 슬개골탈구 코스 – Table Instructor</li><li>2025 GS Medical OLIF Education Course for human neurosurgeons – Anatomy lecturer</li></ul></div><div class="blk"><span class="pill">주요 학술 활동</span><ul><li>2018 한국임상수의학회 춘계학술대회 – Application of ISS score in wild-bore induced multiple trauma in a hunting dog</li><li>2018 한국임상수의학회 추계학술대회 – CORA Based Leveling Osteotomy with Tibial Tuberosity Transposition for Cranial Cruciate Ligament Rupture with Concurrent Medial Patellar Luxation in Two Small Breed Dogs</li><li>2019 25th FECAVA at Saint Petersburg – Poster: 30 second STT test in comparison with conventional 60 second STT test</li><li>2019 25th FECAVA at Saint Petersburg – Poster: Fractures in Korean native cow: Retrospective study</li><li>2019 25th FECAVA at Saint Petersburg – Poster: A comparative study on elbow fracture double plate repair approaches</li><li>2019 한국임상수의학회 – CORA Based Leveling Osteotomy with Tibial Tuberosity Transposition for Cranial Cruciate Ligament Rupture with Concurrent Medial Patellar Luxation in Two Small Breed Dogs</li><li>2020 석사학위논문 – Evaluation of a Modified Suturing Technique for Reducing Carpal Instability induced by Distal Ulnar Ostectomy in Feline Cadaver</li><li>2024 대한종양외과학회 – 공저자: Prediction of the minimum amount of anti-adhesive agent required for entire intra-abdominal cavity using fluorescent dye</li></ul></div></div>
+    </dialog>
+<dialog class="drpop" id="dr-won" aria-label="원형석 수의사" onclick="if(event.target===this)this.close()">
+      <div class="pv"><img src="img/doctors/won.webp" alt="" loading="lazy"></div>
+      <div class="pt"><button type="button" class="x" onclick="this.closest('dialog').close()" aria-label="닫기"></button>
+        <div class="qmark">&ldquo;</div><p class="q"><em>고난이도 내과 전문</em><br>세심한 소통을 바탕으로, 최선의 결과를 만들겠습니다.</p>
+        <div class="nm"><b>원형석</b><span>수의사</span></div><div class="blk"><span class="pill">약력</span><ul><li>경북대학교 내과 실험실 연구원</li><li>당진시청 가축방역관 및 동물보호 업무 담당 공중방역 수의사</li><li>대한공중방역수의사 협회 대외업무이사</li></ul><hr><ul><li>포인트동물의료센터 인턴수의사</li><li>포인트동물의료센터 진료수의사</li></ul><hr><ul><li>영남수의사회 컨퍼런스 참여</li><li>WVC(World Veterinary Congress) 참여</li><li>서울대학교 평창캠퍼스 산업동물임상 교육연수 수료</li><li>인천광역시 수의사회 연수교육 수료</li><li>경기 북부 수의 컨퍼런스 수료</li></ul></div></div>
+    </dialog>
+<dialog class="drpop" id="dr-lee" aria-label="이다은 수의사" onclick="if(event.target===this)this.close()">
+      <div class="pv"><img src="img/doctors/lee.webp" alt="" loading="lazy"></div>
+      <div class="pt"><button type="button" class="x" onclick="this.closest('dialog').close()" aria-label="닫기"></button>
+        <div class="qmark">&ldquo;</div><p class="q"><em>말하지 못하는 아이들을 대신해,</em><br>더 깊이 관찰하고 더 진심으로 진료하겠습니다.</p>
+        <div class="nm"><b>이다은</b><span>수의사</span></div><div class="blk"><span class="pill">약력</span><ul><li>포인트동물의료센터 진료수의사</li></ul><hr><ul><li>건국대학교 부속 동물병원 임상로테이션 수료</li><li>건국대학교 부속 헌혈센터 교육과정 수료</li><li>인천광역시 수의사회 연수교육 수료</li></ul><hr><ul><li>서울 수의임상 컨퍼런스(SVCC) 참여</li><li>수의영양학 컨퍼런스 참여</li></ul></div></div>
+    </dialog>
+<dialog class="drpop" id="dr-kim" aria-label="김대한 수의사" onclick="if(event.target===this)this.close()">
+      <div class="pv"><img src="img/doctors/kim.webp" alt="" loading="lazy"></div>
+      <div class="pt"><button type="button" class="x" onclick="this.closest('dialog').close()" aria-label="닫기"></button>
+        <div class="qmark">&ldquo;</div><p class="q"><em>신중한 진단과 충분한 소통으로</em><br>보이지 않는 곳까지 꼼꼼하게 살피겠습니다.</p>
+        <div class="nm"><b>김대한</b><span>수의사</span></div><div class="blk"><span class="pill">약력</span><ul><li>전북대학교 수의과대학 해부학실험실</li><li>해군 해양의학지원소 수의장교</li><li>거부기 동물병원 진료수의사</li></ul><hr><ul><li>2024 경기북부수의컨퍼런스</li><li>2024 동물행동학 세미나</li><li>2024 소동물 구토, 설사 환자의 임상 접근과 치료 세미나</li><li>2024 심장내과 세미나</li><li>2025 수액 치료 요법 세미나</li><li>2026 호흡곤란 응급처치, 산소치료 세미나</li></ul></div></div>
+    </dialog>
+<dialog class="drpop" id="dr-cho" aria-label="조은주 수의사" onclick="if(event.target===this)this.close()">
+      <div class="pv"><img src="img/doctors/cho.webp" alt="" loading="lazy"></div>
+      <div class="pt"><button type="button" class="x" onclick="this.closest('dialog').close()" aria-label="닫기"></button>
+        <div class="qmark">&ldquo;</div><p class="q"><em>편안한 내일을 선물할 수 있도록,</em><br>세심히 살피고 신중하게 진료하겠습니다.</p>
+        <div class="nm"><b>조은주</b><span>수의사</span></div><div class="blk"><span class="pill">약력</span><ul><li>국경없는 수의사회 정회원</li><li>24시 더케어동물의료센터 인턴수의사</li></ul><hr><ul><li>경상국립대학교 부속 동물병원 임상로테이션 수료</li><li>Fearfree veterinary professional 과정 수료</li><li>경기도수의사회 연수교육 수료</li><li>2025 아시아·태평양 소동물수의사대회(FASAVA) 참석</li><li>2025 하이 행동학 워크숍 수료</li><li>2026 수의영양학회 심화세미나</li></ul></div></div>
+    </dialog>
   </div>
 </section>
 
