@@ -614,3 +614,7 @@ body:has(dialog.drpop[open]){overflow:hidden}
 .txfig figcaption{margin-top:12px;font-size:14px;color:#888;line-height:1.6;word-break:keep-all}
 .txfig.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
 .txfig.duo img{aspect-ratio:1254/1070;object-fit:cover;background:#1e1e1e}
+.who.big{flex-direction:column;text-align:center}
+.intro .who.big{text-align:center}
+.who.big .av{width:280px;height:340px;border-radius:18px;box-shadow:0 0 0 2px rgba(255,255,255,.85),0 18px 40px rgba(0,0,0,.35)}
+@media (max-width:640px){.who.big .av{width:220px;height:268px}}
