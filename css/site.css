@@ -609,3 +609,6 @@ body:has(dialog.drpop[open]){overflow:hidden}
 .txrow ul.chk li:last-child{border-bottom:0}
 .txrow ul.chk b{display:block;color:var(--ink);font-size:16px;font-weight:800;margin-bottom:4px}
 @media (max-width:960px){.txrow{padding:36px 0}.txrow h3{font-size:20px}}
+.txfig{margin:28px 0 0;max-width:860px}
+.txfig img{display:block;width:100%;height:auto;border-radius:20px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.txfig figcaption{margin-top:12px;font-size:14px;color:#888;line-height:1.6;word-break:keep-all}
