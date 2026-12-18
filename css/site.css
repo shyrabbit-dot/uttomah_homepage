@@ -596,3 +596,15 @@ body:has(dialog.drpop[open]){overflow:hidden}
   .drpop .nm b{font-size:28px}
 }
 @media (max-width:480px){.drc .info{flex-direction:column;align-items:flex-start}.drc .info i{display:none}}
+/* 설명형 글 (치과 스케일링 등) */
+.txrows{max-width:1080px;margin:0 auto;border-bottom:1px solid #DCD8D3}
+.txrow{display:grid;grid-template-columns:300px 1fr;gap:56px;padding:48px 0;border-top:1px solid #DCD8D3}
+.txrow h3{font-size:22px;font-weight:800;line-height:1.45;letter-spacing:-.02em;color:var(--ink)}
+.txrow h3 span{display:block;font-size:14px;font-weight:800;color:var(--red);letter-spacing:.12em;margin-bottom:10px}
+.txrow .tx p{font-size:16px;line-height:1.9;color:#555;word-break:keep-all}
+.txrow .tx p+p,.txrow .tx ul+p{margin-top:14px}
+.txrow ul.chk{list-style:none;margin:18px 0;background:#fff;border-radius:18px;padding:8px 24px}
+.txrow ul.chk li{padding:16px 0;font-size:15px;line-height:1.75;color:#555;border-bottom:1px solid var(--line)}
+.txrow ul.chk li:last-child{border-bottom:0}
+.txrow ul.chk b{display:block;color:var(--ink);font-size:16px;font-weight:800;margin-bottom:4px}
+@media (max-width:960px){.txrow{grid-template-columns:1fr;gap:16px;padding:36px 0}.txrow h3{font-size:20px}}
