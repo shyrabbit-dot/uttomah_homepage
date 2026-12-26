@@ -207,7 +207,7 @@ ol.steps span{color:var(--muted);font-size:15px}
 .info dt{font-weight:700;color:var(--ink)}
 .info dd{color:var(--body)}
 .info .btns{display:flex;gap:8px;margin-top:28px;flex-wrap:wrap}
-.info .btn.dark{height:50px}
+.info .btn{height:54px;justify-content:center}
 
 footer{background:#0F1114;color:#8E949B;padding:72px 0 120px;font-size:14px}
 footer .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px}
@@ -618,3 +618,29 @@ body:has(dialog.drpop[open]){overflow:hidden}
 .intro .who.big{text-align:center}
 .who.big .av{width:280px;height:340px;border-radius:18px;box-shadow:0 0 0 2px rgba(255,255,255,.85),0 18px 40px rgba(0,0,0,.35)}
 @media (max-width:640px){.who.big .av{width:220px;height:268px}}
+/* 오시는 길: 지도 크게 + 정보 / 주차 */
+.loc .mapbox{display:block;margin-top:48px;border-radius:24px;overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.08);background:#eee}
+.loc .mapbox img{display:block;width:100%;height:auto}
+.loc .locinfo{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;margin-top:40px;align-items:start}
+.loc .copy{position:relative;display:inline-flex;vertical-align:-4px;margin-left:6px;width:28px;height:28px;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;color:var(--muted);padding:0}
+.loc .copy:hover{color:var(--ink);border-color:var(--ink)}
+.loc .copy svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.loc .copy span{position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);white-space:nowrap;background:var(--ink);color:#fff;font-size:12px;font-weight:600;padding:6px 10px;border-radius:6px;opacity:0;pointer-events:none;transition:.2s}
+.loc .copy.ok span{opacity:1}
+.loc .park{background:#fff;border-radius:20px;padding:28px 30px}
+.loc .park h4{font-size:18px;font-weight:800;color:var(--ink);margin-bottom:14px}
+.loc .park ol{list-style:none;counter-reset:pk;margin:0;padding:0}
+.loc .park li{counter-increment:pk;position:relative;padding:10px 0 10px 34px;font-size:15px;line-height:1.65;color:#444;border-top:1px solid var(--line);word-break:keep-all}
+.loc .park li:first-child{border-top:0}
+.loc .park li::before{content:counter(pk);position:absolute;left:0;top:11px;width:22px;height:22px;border-radius:50%;background:var(--red);color:#fff;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.loc .park em{font-style:normal;color:var(--muted)}
+@media (max-width:960px){.loc .locinfo{grid-template-columns:1fr;gap:28px}.loc .mapbox{margin-top:32px;border-radius:16px}}
+/* 운영안내: 예약우선제 */
+.tbl .rz-h{display:block;font-size:16px;margin-bottom:6px}
+.tbl ul.rz{list-style:none;margin:0;padding:0}
+.tbl ul.rz li{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line);line-height:1.7;word-break:keep-all}
+.tbl ul.rz li:first-child{border-top:0}
+.tbl ul.rz svg{flex:none;width:26px;height:26px;fill:none;stroke:var(--red);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-top:1px}
+.tbl .rz-ok{display:block;margin-top:4px;color:var(--red);font-weight:700}
+.tbl .rz-ok::before{content:"✔ "}
+@media (max-width:640px){.loc .mapbox img{height:340px;object-fit:cover;object-position:55% 43%}.info .btns .btn{flex:1 1 100%}}
