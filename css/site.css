@@ -644,3 +644,6 @@ body:has(dialog.drpop[open]){overflow:hidden}
 .tbl .rz-ok{display:block;margin-top:4px;color:var(--red);font-weight:700}
 .tbl .rz-ok::before{content:"✔ "}
 @media (max-width:640px){.loc .mapbox img{height:340px;object-fit:cover;object-position:55% 43%}.info .btns .btn{flex:1 1 100%}}
+.loc .park li{display:flex;align-items:flex-start;gap:12px}
+.loc .park li .tx{flex:1}
+.loc .park li .copy{margin:0;flex:none}
