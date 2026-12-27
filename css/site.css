@@ -647,3 +647,6 @@ body:has(dialog.drpop[open]){overflow:hidden}
 .loc .park li{display:flex;align-items:flex-start;gap:12px}
 .loc .park li .tx{flex:1}
 .loc .park li .copy{margin:0;flex:none}
+.loc .copy{width:auto;height:28px;padding:0 10px;gap:5px}
+.loc .copy .lb{font-size:12px;font-weight:700;color:inherit;white-space:nowrap}
+.loc .copy svg{width:14px;height:14px}
