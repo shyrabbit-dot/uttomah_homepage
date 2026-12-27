@@ -655,3 +655,7 @@ body:has(dialog.drpop[open]){overflow:hidden}
 .stlead{text-align:center;max-width:920px;margin:0 auto 60px;font-size:clamp(15px,1.4vw,18px);line-height:1.9;color:#555;word-break:keep-all}
 .txrow .tx p b{color:var(--ink)}
 @media (max-width:640px){.stfig{margin:-16px auto 20px}.stlead{margin-bottom:40px}.stlead br{display:none}}
+.txrow ul.chk.steps{margin-top:0}
+.txrow ul.chk.steps b{display:flex;align-items:center;gap:10px}
+.txrow ul.chk.steps em{font-style:normal;flex:none;width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font-size:13px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+.txrow ul.chk.steps li{padding-left:0}
