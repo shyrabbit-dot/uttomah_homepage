@@ -659,3 +659,18 @@ body:has(dialog.drpop[open]){overflow:hidden}
 .txrow ul.chk.steps b{display:flex;align-items:center;gap:10px}
 .txrow ul.chk.steps em{font-style:normal;flex:none;width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font-size:13px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
 .txrow ul.chk.steps li{padding-left:0}
+/* 퀵메뉴 아이콘 보완 */
+.qm{border-radius:16px 0 0 16px;overflow:hidden}
+.qm a{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 0 15px;letter-spacing:-.01em;transition:background .2s}
+.qm a:hover{background:#262B31}
+.qm a:first-child:hover{background:var(--red-d)}
+.qm a:last-child{border-bottom:0}
+.qm a i{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.08);transition:transform .2s}
+.qm a:first-child i{background:rgba(255,255,255,.18)}
+.qm a:hover i{transform:translateY(-2px)}
+.qm svg{margin:0;width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.qm svg .d2{fill:#fff;stroke:none}
+.qm i.kk{background:#FEE500}
+.qm i.kk svg .f{fill:#3C1E1E;stroke:none}
+.qm i.kk svg .d{fill:#FEE500;stroke:none}
+.qm i.nb{background:#03C75A}
