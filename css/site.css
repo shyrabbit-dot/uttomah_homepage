@@ -674,3 +674,13 @@ body:has(dialog.drpop[open]){overflow:hidden}
 .qm i.kk svg .f{fill:#3C1E1E;stroke:none}
 .qm i.kk svg .d{fill:#FEE500;stroke:none}
 .qm i.nb{background:#03C75A}
+/* 모바일 하단바 아이콘 보완 */
+.mbar a{display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 0 calc(9px + env(safe-area-inset-bottom));border-left:1px solid rgba(255,255,255,.08);letter-spacing:-.01em}
+.mbar a:first-child{border-left:0}
+.mbar a i{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.08)}
+.mbar a.r i{background:rgba(255,255,255,.18)}
+.mbar svg{margin:0;width:19px;height:19px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mbar svg .d2{fill:#fff;stroke:none}
+.mbar i.kk{background:#FEE500}
+.mbar i.kk svg .f{fill:#3C1E1E;stroke:none}
+.mbar i.kk svg .d{fill:#FEE500;stroke:none}
