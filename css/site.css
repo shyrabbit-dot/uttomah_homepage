@@ -710,3 +710,4 @@ footer .copy nav a{color:#9AA0A7}
 footer .copy nav a:hover{color:#fff}
 @media (max-width:960px){footer .fg{grid-template-columns:1fr;gap:28px}footer{padding-bottom:110px}}
 @media (max-width:640px){footer .ftop{flex-direction:column;align-items:flex-start}footer .copy{flex-direction:column;align-items:flex-start}}
+footer .flogo img{display:block;height:25px;width:auto}
