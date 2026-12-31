@@ -684,3 +684,29 @@ body:has(dialog.drpop[open]){overflow:hidden}
 .mbar i.kk{background:#FEE500}
 .mbar i.kk svg .f{fill:#3C1E1E;stroke:none}
 .mbar i.kk svg .d{fill:#FEE500;stroke:none}
+/* 푸터 리디자인 */
+footer{padding:64px 0 48px;color:#9AA0A7;font-size:14px}
+footer .ftop{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.08)}
+footer .sns{display:flex;gap:10px}
+footer .sns a{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.08);transition:transform .2s,background .2s}
+footer .sns a:hover{transform:translateY(-2px);background:rgba(255,255,255,.16)}
+footer .sns svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+footer .sns svg .d2{fill:#fff;stroke:none}
+footer .sns a.kk{background:#FEE500}
+footer .sns a.kk svg .f{fill:#3C1E1E;stroke:none}
+footer .sns a.kk svg .d{fill:#FEE500;stroke:none}
+footer .sns a.nb{background:#03C75A}
+footer .fg{grid-template-columns:repeat(3,1fr);gap:40px;padding:40px 0}
+footer h5{color:#6E757D;font-size:12px;font-weight:700;letter-spacing:.12em;margin-bottom:14px}
+footer .fg p{color:#D3D7DC;font-size:15px;line-height:1.75}
+footer .fg p b{color:#fff;font-weight:700}
+footer .fg p.sm{margin-top:8px;color:#8E949B;font-size:13px}
+footer .fg p.sm a{color:#D3D7DC;border-bottom:1px solid rgba(255,255,255,.25)}
+footer .fg p.sm a:hover{color:#fff;border-color:#fff}
+footer .tel{display:inline-block;color:#fff;font-size:28px;font-weight:800;letter-spacing:-.01em;line-height:1.2}
+footer .copy{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:0;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);font-size:12px;color:#6E757D}
+footer .copy nav{display:flex;gap:18px}
+footer .copy nav a{color:#9AA0A7}
+footer .copy nav a:hover{color:#fff}
+@media (max-width:960px){footer .fg{grid-template-columns:1fr;gap:28px}footer{padding-bottom:110px}}
+@media (max-width:640px){footer .ftop{flex-direction:column;align-items:flex-start}footer .copy{flex-direction:column;align-items:flex-start}}
